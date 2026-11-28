@@ -1,0 +1,2990 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SYLLABUS — Exam Preparation Tracker</title>
+  <meta name="application-name" content="SYLLABUS" />
+  <meta name="apple-mobile-web-app-title" content="SYLLABUS" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="theme-color" content="#4f46e5" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%234f46e5'/%3E%3Cstop offset='100%25' stop-color='%237c3aed'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='url(%23g)'/%3E%3Cpath d='M19 18h20a4 4 0 0 1 4 4v24a2 2 0 0 1-2 2H21a4 4 0 0 1-4-4V20a2 2 0 0 1 2-2z' fill='none' stroke='%23ffffff' stroke-width='3.5' stroke-linejoin='round'/%3E%3Cpath d='M24 26h13M24 33h13M24 40h8' stroke='%23ffffff' stroke-width='3.2' stroke-linecap='round'/%3E%3Ccircle cx='46' cy='44' r='10' fill='%2310b981' stroke='%23ffffff' stroke-width='2.5'/%3E%3Cpath d='M42 44l2.7 2.7L50 41.3' fill='none' stroke='%23ffffff' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E" />
+  <link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%234f46e5'/%3E%3Cstop offset='100%25' stop-color='%237c3aed'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='url(%23g)'/%3E%3Cpath d='M19 18h20a4 4 0 0 1 4 4v24a2 2 0 0 1-2 2H21a4 4 0 0 1-4-4V20a2 2 0 0 1 2-2z' fill='none' stroke='%23ffffff' stroke-width='3.5' stroke-linejoin='round'/%3E%3Cpath d='M24 26h13M24 33h13M24 40h8' stroke='%23ffffff' stroke-width='3.2' stroke-linecap='round'/%3E%3Ccircle cx='46' cy='44' r='10' fill='%2310b981' stroke='%23ffffff' stroke-width='2.5'/%3E%3Cpath d='M42 44l2.7 2.7L50 41.3' fill='none' stroke='%23ffffff' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Oriya:wght@400;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+            odia: ['Poppins', 'Noto Sans Oriya', 'sans-serif'],
+          },
+          boxShadow: {
+            soft: '0 8px 30px rgba(15, 23, 42, 0.06)',
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    /* Global Transitions & Helpers */
+    .progress-fill {
+      transition: width 0.35s cubic-bezier(0.22, 1, 0.36, 1), background-color 0.25s ease;
+    }
+    .ring-transition {
+      transition: stroke-dashoffset 0.5s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    /* =========================================================================
+       SCOPED STYLES FOR ODIA VIEW (#view-odia)
+       ========================================================================= */
+    #view-odia {
+      --odia-bg-gradient: linear-gradient(135deg, #f0f4ff 0%, #e6eeff 50%, #f5f0ff 100%);
+      --odia-card-bg: #ffffff;
+      --odia-primary: #4f46e5;
+      --odia-primary-light: #eef2ff;
+      --odia-success: #16a34a;
+      --odia-success-bg: #dcfce7;
+      --odia-success-border: #86efac;
+      --odia-text-dark: #1e293b;
+      --odia-border-color: #e2e8f0;
+      --odia-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.08), 0 8px 10px -6px rgba(0, 0, 0, 0.04);
+      font-family: 'Poppins', 'Noto Sans Oriya', sans-serif;
+      background: var(--odia-bg-gradient);
+      color: var(--odia-text-dark);
+      min-height: calc(100vh - 57px);
+      padding: 1.75rem 1rem 5rem 1rem;
+      line-height: 1.6;
+    }
+    #view-odia .odia-container { max-width: 920px; margin: 0 auto; }
+    #view-odia .odia-header {
+      background: linear-gradient(135deg, #4338ca 0%, #6366f1 50%, #8b5cf6 100%);
+      color: white;
+      padding: 2rem;
+      border-radius: 20px;
+      text-align: center;
+      box-shadow: var(--odia-shadow);
+      margin-bottom: 1.5rem;
+      position: relative;
+      overflow: hidden;
+    }
+    #view-odia .odia-header::before {
+      content: "";
+      position: absolute;
+      top: -50%;
+      right: -10%;
+      width: 250px;
+      height: 250px;
+      background: rgba(255, 255, 255, 0.1);
+      border-radius: 50%;
+    }
+    #view-odia .odia-header h1 {
+      font-family: 'Noto Sans Oriya', sans-serif;
+      font-size: clamp(1.5rem, 3.5vw, 2rem);
+      font-weight: 700;
+      margin-bottom: 0.3rem;
+      letter-spacing: 0.5px;
+    }
+    #view-odia .odia-header p { font-size: 0.95rem; opacity: 0.92; }
+    #view-odia .odia-progress-container {
+      background: rgba(255, 255, 255, 0.2);
+      border-radius: 999px;
+      height: 14px;
+      margin-top: 1.2rem;
+      overflow: hidden;
+      backdrop-filter: blur(4px);
+    }
+    #view-odia .odia-progress-bar {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, #4ade80, #22c55e);
+      border-radius: 999px;
+      transition: width 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+    #view-odia .odia-progress-text { font-size: 0.85rem; margin-top: 0.5rem; font-weight: 600; }
+    #view-odia .odia-controls {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 1.5rem;
+      background: var(--odia-card-bg);
+      padding: 1rem 1.25rem;
+      border-radius: 14px;
+      box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+    }
+    #view-odia .odia-add-form { display: flex; gap: 0.5rem; flex: 1; min-width: 250px; }
+    #view-odia .odia-add-form input {
+      flex: 1;
+      padding: 0.6rem 1rem;
+      border: 2px solid var(--odia-border-color);
+      border-radius: 10px;
+      font-family: 'Noto Sans Oriya', 'Poppins', sans-serif;
+      font-size: 0.95rem;
+      outline: none;
+    }
+    #view-odia .odia-add-form input:focus { border-color: var(--odia-primary); }
+    #view-odia .odia-btn {
+      padding: 0.6rem 1.1rem;
+      border: none;
+      border-radius: 10px;
+      font-weight: 600;
+      font-size: 0.88rem;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+    }
+    #view-odia .odia-btn-primary { background: var(--odia-primary); color: white; }
+    #view-odia .odia-btn-primary:hover { background: #3730a3; transform: translateY(-1px); }
+    #view-odia .odia-btn-reset { background: #fee2e2; color: #dc2626; }
+    #view-odia .odia-btn-reset:hover { background: #fecaca; }
+    #view-odia .odia-cat-section { margin-bottom: 1.75rem; }
+    #view-odia .odia-cat-title {
+      font-size: 1.05rem;
+      font-weight: 700;
+      margin-bottom: 0.85rem;
+      padding-left: 0.75rem;
+      border-left: 4px solid var(--odia-primary);
+      color: #334155;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+    #view-odia .odia-cat-badge {
+      font-size: 0.75rem;
+      padding: 0.15rem 0.6rem;
+      border-radius: 999px;
+      font-weight: 600;
+    }
+    #view-odia .odia-lesson-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      gap: 0.9rem;
+    }
+    #view-odia .odia-lesson-card {
+      background: var(--odia-card-bg);
+      border: 2px solid var(--odia-border-color);
+      border-radius: 14px;
+      padding: 1rem 1.2rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      cursor: pointer;
+      transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.03);
+      user-select: none;
+    }
+    #view-odia .odia-lesson-card:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 15px rgba(0, 0, 0, 0.06);
+      border-color: #cbd5e1;
+    }
+    #view-odia .odia-lesson-info { display: flex; align-items: center; gap: 0.85rem; }
+    #view-odia .odia-lesson-number {
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+      background: var(--cat-bg, #eef2ff);
+      color: var(--cat-color, #4f46e5);
+      font-weight: 700;
+      font-size: 0.85rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    #view-odia .odia-lesson-name {
+      font-family: 'Noto Sans Oriya', sans-serif;
+      font-size: 1.15rem;
+      font-weight: 600;
+      color: var(--odia-text-dark);
+    }
+    #view-odia .odia-check-icon {
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      border: 2px solid #cbd5e1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: transparent;
+      font-size: 0.85rem;
+      flex-shrink: 0;
+    }
+    #view-odia .odia-lesson-card.completed {
+      background: var(--odia-success-bg);
+      border-color: var(--odia-success-border);
+    }
+    #view-odia .odia-lesson-card.completed .odia-lesson-number {
+      background: var(--odia-success);
+      color: white;
+    }
+    #view-odia .odia-lesson-card.completed .odia-lesson-name {
+      color: var(--odia-success);
+      text-decoration: line-through;
+      text-decoration-color: #15803d;
+      text-decoration-thickness: 2.5px;
+    }
+    #view-odia .odia-lesson-card.completed .odia-check-icon {
+      background: var(--odia-success);
+      border-color: var(--odia-success);
+      color: white;
+    }
+    #view-odia .odia-status-footer {
+      margin-top: 2.5rem;
+      background: var(--odia-card-bg);
+      border-radius: 20px;
+      padding: 1.5rem 2rem;
+      box-shadow: var(--odia-shadow);
+      border-top: 5px solid var(--odia-primary);
+    }
+    #view-odia .odia-status-header { text-align: center; font-size: 1.1rem; font-weight: 700; margin-bottom: 1.2rem; }
+    #view-odia .odia-stats-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; }
+    @media (max-width: 600px) { #view-odia .odia-stats-grid { grid-template-columns: 1fr; } }
+    #view-odia .odia-stat-box { padding: 1.2rem; border-radius: 14px; text-align: center; }
+    #view-odia .odia-stat-total { background: #eff6ff; border: 1px solid #bfdbfe; color: #1d4ed8; }
+    #view-odia .odia-stat-completed { background: #f0fdf4; border: 1px solid #bbf7d0; color: #15803d; }
+    #view-odia .odia-stat-remaining { background: #fffbeb; border: 1px solid #fde68a; color: #b45309; }
+    #view-odia .odia-stat-value { font-size: 2.2rem; font-weight: 700; line-height: 1.1; margin-bottom: 0.3rem; }
+    #view-odia .odia-stat-label { font-size: 0.88rem; font-weight: 600; }
+    #view-odia .odia-stat-odia { font-family: 'Noto Sans Oriya', sans-serif; font-size: 0.85rem; opacity: 0.85; display: block; }
+
+    /* =========================================================================
+       SCOPED STYLES FOR ENGLISH VIEW (#view-english)
+       ========================================================================= */
+    #view-english {
+      --eng-bg: #f4f6fb;
+      --eng-card: #ffffff;
+      --eng-ink: #182235;
+      --eng-muted: #68758a;
+      --eng-accent: #465de5;
+      --eng-line: #e7eaf2;
+      --eng-red: #dc3545;
+      background: var(--eng-bg);
+      color: var(--eng-ink);
+      font: 15px/1.5 system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
+      padding-bottom: 175px;
+      min-height: calc(100vh - 57px);
+    }
+    #view-english .eng-header {
+      background: linear-gradient(125deg, #263b91, #596be8);
+      color: #fff;
+      padding: 34px 18px 42px;
+    }
+    #view-english .eng-wrap { max-width: 980px; margin: auto; }
+    #view-english .eng-header h1 { font-size: clamp(24px, 4vw, 35px); line-height: 1.15; margin: 0 0 8px; font-weight: 800; }
+    #view-english .eng-header p { margin: 0; color: #e7eaff; }
+    #view-english .eng-topline { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; margin-top: 20px; }
+    #view-english .eng-pill { background: #ffffff20; border: 1px solid #ffffff40; border-radius: 999px; padding: 7px 14px; font-size: 13px; }
+    #view-english .eng-main { max-width: 980px; margin: -18px auto 0; padding: 0 16px; }
+    #view-english .eng-toolbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+      background: var(--eng-card);
+      border: 1px solid var(--eng-line);
+      border-radius: 14px;
+      padding: 14px 16px;
+      margin-bottom: 16px;
+      box-shadow: 0 5px 18px #25345b0a;
+    }
+    #view-english .eng-toolbar span { color: var(--eng-muted); font-size: 13px; }
+    #view-english .eng-reset {
+      border: 1px solid #f0b9bf;
+      background: #fff5f6;
+      color: #b42332;
+      border-radius: 9px;
+      padding: 8px 14px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    #view-english .eng-reset:hover { background: #ffe4e6; }
+    #view-english .eng-topic {
+      background: var(--eng-card);
+      border: 1px solid var(--eng-line);
+      border-radius: 14px;
+      margin: 0 0 14px;
+      overflow: hidden;
+      box-shadow: 0 4px 15px #25345b08;
+    }
+    #view-english .eng-topic-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 14px 17px;
+      background: #fbfcff;
+      border-bottom: 1px solid var(--eng-line);
+    }
+    #view-english .eng-topic-head h2 { font-size: 16px; margin: 0; font-weight: 700; }
+    #view-english .eng-topic-count { font-size: 12px; color: var(--eng-muted); white-space: nowrap; font-weight: 600; }
+    #view-english .eng-lessons { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 12px; padding: 5px 16px; }
+    @media (max-width: 620px) { #view-english .eng-lessons { grid-template-columns: 1fr; } }
+    #view-english .eng-lesson {
+      display: flex;
+      align-items: center;
+      gap: 11px;
+      min-height: 48px;
+      border-bottom: 1px solid #f0f2f7;
+      padding: 7px 2px;
+      cursor: pointer;
+      user-select: none;
+      position: relative;
+    }
+    #view-english .eng-lesson:last-child { border-bottom: 0; }
+    #view-english .eng-lesson input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+    #view-english .eng-box {
+      width: 21px;
+      height: 21px;
+      flex: 0 0 21px;
+      border: 1.7px solid #aab3c4;
+      border-radius: 6px;
+      display: grid;
+      place-items: center;
+      background: #fff;
+    }
+    #view-english .eng-box::after { content: ""; font-size: 15px; font-weight: 900; color: var(--eng-red); line-height: 1; }
+    #view-english .eng-lesson input:checked + .eng-box { border-color: #f0a0a8; background: #fff1f2; }
+    #view-english .eng-lesson input:checked + .eng-box::after { content: "❌"; }
+    #view-english .eng-lesson-name { font-size: 14px; }
+    #view-english .eng-lesson input:checked ~ .eng-lesson-name { color: #8a5260; font-weight: 500; }
+    #view-english .eng-footer {
+      position: fixed;
+      z-index: 25;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      background: #fff;
+      border-top: 1px solid #dfe4ef;
+      box-shadow: 0 -8px 28px #18223512;
+      padding: 13px 16px calc(13px + env(safe-area-inset-bottom));
+    }
+    #view-english .eng-stats { max-width: 980px; margin: auto; }
+    #view-english .eng-statrow { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin-bottom: 10px; }
+    @media (max-width: 620px) { #view-english .eng-statrow { grid-template-columns: repeat(2, 1fr); gap: 7px; } }
+    #view-english .eng-stat { background: #f7f8fc; border: 1px solid #edf0f6; border-radius: 10px; padding: 8px 10px; }
+    #view-english .eng-stat small { display: block; color: var(--eng-muted); font-size: 11px; }
+    #view-english .eng-stat strong { font-size: 19px; }
+    #view-english .eng-progressline { height: 9px; background: #e9edf7; border-radius: 99px; overflow: hidden; }
+    #view-english .eng-progressfill {
+      height: 100%;
+      width: 0;
+      background: linear-gradient(90deg, #465de5, #25a879);
+      border-radius: 99px;
+      transition: width 0.25s;
+    }
+    #view-english .eng-progressmeta { display: flex; justify-content: space-between; color: var(--eng-muted); font-size: 11px; margin-top: 5px; }
+
+    /* =========================================================================
+       SCOPED STYLES FOR MATH & REASONING VIEWS (#view-math, #view-reason)
+       ========================================================================= */
+    .sys-tracker-view {
+      --sys-bg: #f4f6f9;
+      --sys-card-bg: #ffffff;
+      --sys-text-main: #1e293b;
+      --sys-text-muted: #64748b;
+      --sys-border: #e2e8f0;
+      --sys-primary: #2563eb;
+      --sys-success: #16a34a;
+      --sys-shadow: 0 4px 12px rgba(15, 23, 42, 0.06);
+      background-color: var(--sys-bg);
+      color: var(--sys-text-main);
+      line-height: 1.6;
+      padding: 24px 16px 60px;
+      min-height: calc(100vh - 57px);
+    }
+    .sys-tracker-view .sys-container { max-width: 1100px; margin: 0 auto; }
+    .sys-tracker-view .sys-header {
+      background: var(--sys-card-bg);
+      border: 1px solid var(--sys-border);
+      border-radius: 14px;
+      padding: 24px 28px;
+      box-shadow: var(--sys-shadow);
+      margin-bottom: 24px;
+    }
+    .sys-tracker-view .sys-header-top {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      margin-bottom: 18px;
+    }
+    .sys-tracker-view h1 { font-size: clamp(1.35rem, 3vw, 1.75rem); font-weight: 700; color: #0f172a; letter-spacing: -0.02em; }
+    .sys-tracker-view .sys-subtitle { color: var(--sys-text-muted); font-size: 0.93rem; margin-top: 4px; }
+    .sys-tracker-view .sys-controls { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+    .sys-tracker-view input[type="text"],
+    .sys-tracker-view select {
+      padding: 9px 14px;
+      border: 1px solid var(--sys-border);
+      border-radius: 8px;
+      font-size: 0.9rem;
+      color: var(--sys-text-main);
+      background: #f8fafc;
+      outline: none;
+    }
+    .sys-tracker-view input[type="text"]:focus,
+    .sys-tracker-view select:focus { border-color: var(--sys-primary); background: #fff; }
+    .sys-tracker-view .sys-btn {
+      padding: 9px 14px;
+      border: 1px solid var(--sys-border);
+      border-radius: 8px;
+      background: #fff;
+      color: var(--sys-text-main);
+      font-size: 0.88rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .sys-tracker-view .sys-btn:hover { background: #f1f5f9; }
+    .sys-tracker-view .sys-progress-wrapper {
+      background: #f8fafc;
+      border: 1px solid var(--sys-border);
+      border-radius: 10px;
+      padding: 14px 18px;
+    }
+    .sys-tracker-view .sys-progress-stats { display: flex; justify-content: space-between; font-size: 0.88rem; font-weight: 600; margin-bottom: 8px; }
+    .sys-tracker-view .sys-progress-bar-bg { width: 100%; height: 10px; background: #e2e8f0; border-radius: 999px; overflow: hidden; }
+    .sys-tracker-view .sys-progress-bar-fill {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, var(--sys-primary), var(--sys-success));
+      border-radius: 999px;
+      transition: width 0.3s ease;
+    }
+    .sys-tracker-view .sys-module-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(460px, 1fr)); gap: 22px; }
+    @media (max-width: 560px) { .sys-tracker-view .sys-module-grid { grid-template-columns: 1fr; } }
+    .sys-tracker-view .sys-module-card {
+      background: var(--sys-card-bg);
+      border: 1px solid var(--sys-border);
+      border-radius: 14px;
+      box-shadow: var(--sys-shadow);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+    .sys-tracker-view .sys-module-header {
+      padding: 18px 22px;
+      border-bottom: 1px solid var(--sys-border);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+    }
+    .sys-tracker-view .sys-module-title-group { display: flex; align-items: center; gap: 10px; }
+    .sys-tracker-view .sys-badge { display: inline-block; width: 12px; height: 12px; border-radius: 50%; flex-shrink: 0; }
+    .sys-tracker-view .sys-module-title { font-size: 1.12rem; font-weight: 700; }
+    .sys-tracker-view .sys-module-count {
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--sys-text-muted);
+      background: #f1f5f9;
+      padding: 4px 10px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+    .sys-tracker-view .sys-topic-list { list-style: none; padding: 12px 22px 20px; }
+    .sys-tracker-view .sys-topic-item { border-bottom: 1px solid #f1f5f9; padding: 12px 0; }
+    .sys-tracker-view .sys-topic-item:last-child { border-bottom: none; padding-bottom: 0; }
+    .sys-tracker-view .sys-topic-row { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; }
+    .sys-tracker-view .sys-topic-left { display: flex; align-items: flex-start; gap: 12px; flex: 1; }
+    .sys-tracker-view input[type="checkbox"] { width: 18px; height: 18px; margin-top: 3px; accent-color: var(--sys-primary); cursor: pointer; flex-shrink: 0; }
+    .sys-tracker-view .sys-topic-info { flex: 1; }
+    .sys-tracker-view .sys-topic-name { font-weight: 600; font-size: 0.98rem; color: #0f172a; cursor: pointer; }
+    .sys-tracker-view .sys-topic-item.completed .sys-topic-name { text-decoration: line-through; color: var(--sys-text-muted); }
+    .sys-tracker-view .sys-topic-subtopics { font-size: 0.84rem; color: var(--sys-text-muted); margin-top: 3px; }
+    .sys-tracker-view .sys-topic-order {
+      font-size: 0.75rem;
+      font-weight: 700;
+      color: var(--sys-text-muted);
+      background: #f8fafc;
+      border: 1px solid var(--sys-border);
+      padding: 2px 8px;
+      border-radius: 6px;
+      white-space: nowrap;
+    }
+    .sys-tracker-view .sys-notes-toggle {
+      font-size: 0.78rem;
+      color: var(--sys-primary);
+      background: none;
+      border: none;
+      padding: 0;
+      margin-top: 5px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .sys-tracker-view .sys-notes-toggle:hover { text-decoration: underline; }
+    .sys-tracker-view .sys-topic-note-box { display: none; margin-top: 8px; }
+    .sys-tracker-view .sys-topic-note-box.open { display: block; }
+    .sys-tracker-view textarea {
+      width: 100%;
+      padding: 8px 10px;
+      border: 1px solid var(--sys-border);
+      border-radius: 8px;
+      font-family: inherit;
+      font-size: 0.85rem;
+      resize: vertical;
+      min-height: 58px;
+      background: #f8fafc;
+    }
+    .sys-tracker-view textarea:focus { outline: none; border-color: var(--sys-primary); background: #fff; }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-900 min-h-screen antialiased selection:bg-indigo-100 selection:text-indigo-900">
+
+  <!-- Toast Notification Container (replaces alert()) -->
+  <div id="global-toast-container" class="fixed bottom-4 right-4 z-[60] flex flex-col gap-2 pointer-events-none max-w-sm w-full px-4 sm:px-0"></div>
+
+  <!-- Custom Non-Blocking Confirmation Modal (replaces confirm()) -->
+  <div id="global-confirm-modal" class="fixed inset-0 z-[70] hidden items-center justify-center p-4 bg-slate-950/60 backdrop-blur-xs">
+    <div class="bg-white border border-slate-200 rounded-2xl max-w-md w-full p-6 shadow-2xl">
+      <div class="flex items-start gap-3.5">
+        <div id="gcm-icon" class="w-10 h-10 rounded-xl bg-rose-100 text-rose-600 flex items-center justify-center text-xl shrink-0">⚠️</div>
+        <div>
+          <h3 id="gcm-title" class="text-lg font-bold text-slate-900">Confirm Action</h3>
+          <p id="gcm-message" class="text-sm text-slate-600 mt-1">Are you sure you want to proceed?</p>
+        </div>
+      </div>
+      <div class="flex justify-end gap-2.5 mt-6">
+        <button id="gcm-cancel" type="button" class="px-4 py-2 rounded-xl text-sm font-semibold bg-slate-100 hover:bg-slate-200 text-slate-700 transition cursor-pointer">
+          Cancel
+        </button>
+        <button id="gcm-proceed" type="button" class="px-4 py-2 rounded-xl text-sm font-semibold bg-rose-600 hover:bg-rose-700 text-white shadow-sm transition cursor-pointer">
+          Confirm
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================================
+       PERSISTENT SUB-VIEW TOP BAR (Shown on #odia, #english, #gs, #math, #reason, #comput)
+       ========================================================================= -->
+  <nav id="subview-navbar" class="hidden sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-200 shadow-xs">
+    <div class="max-w-7xl mx-auto px-3 sm:px-6 py-2.5 flex items-center justify-between gap-2 overflow-x-auto">
+      <div class="flex items-center gap-2.5 shrink-0">
+        <a href="#home"
+           class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-slate-900 hover:bg-indigo-600 text-white text-xs sm:text-sm font-semibold shadow-xs transition">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.3" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M10 19l-7-7m0 0l7-7m-7 7h18" />
+          </svg>
+          <span>Back to Home</span>
+        </a>
+        <div id="subview-active-badge" class="hidden sm:inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-indigo-50 border border-indigo-100 text-indigo-800 text-xs font-bold tabular-nums">
+          ODIA: 0%
+        </div>
+      </div>
+
+      <!-- Quick Subject Switcher Pills -->
+      <div id="subview-switcher-pills" class="flex items-center gap-1.5 shrink-0">
+        <!-- Populated dynamically with live percentages -->
+      </div>
+    </div>
+  </nav>
+
+  <!-- =========================================================================
+       VIEW 1: HOME PAGE DASHBOARD (#home)
+       ========================================================================= -->
+  <div id="view-home" class="app-view">
+    <header class="bg-white border-b border-slate-200/80 sticky top-0 z-30 backdrop-blur-md bg-white/90">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+        <div class="flex items-start sm:items-center gap-3">
+          <div class="w-11 h-11 rounded-xl bg-gradient-to-br from-indigo-600 to-violet-600 text-white flex items-center justify-center shadow-sm shadow-indigo-200 shrink-0">
+            <svg class="w-6 h-6" viewBox="0 0 64 64" fill="none">
+              <path d="M16 14h24a4 4 0 0 1 4 4v28a2 2 0 0 1-2 2H18a4 4 0 0 1-4-4V16a2 2 0 0 1 2-2z" stroke="currentColor" stroke-width="4" stroke-linejoin="round"/>
+              <path d="M22 24h15M22 32h15M22 40h9" stroke="currentColor" stroke-width="3.6" stroke-linecap="round"/>
+              <circle cx="48" cy="46" r="11" fill="#10b981" stroke="#ffffff" stroke-width="3"/>
+              <path d="M43.5 46l3 3 5.5-5.5" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <div>
+            <div class="flex items-center gap-2 flex-wrap">
+              <h1 class="text-xl sm:text-2xl font-extrabold tracking-tight text-slate-900">
+                SYLLABUS
+              </h1>
+              <span class="text-xs sm:text-sm font-semibold text-slate-500">Exam Preparation Tracker</span>
+              <span id="home-status-pill" class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-semibold bg-indigo-50 text-indigo-700 border border-indigo-100">
+                6 Linked Trackers
+              </span>
+            </div>
+            <p class="text-xs sm:text-sm text-slate-500 mt-0.5">
+              Click any subject card below to open its full syllabus tracker &amp; update live completion status.
+            </p>
+          </div>
+        </div>
+
+        <!-- Home Header Actions: Export / Import Backup & Reset All Data -->
+        <div class="flex items-center gap-2 flex-wrap">
+          <button id="home-export-btn" type="button"
+            class="inline-flex items-center gap-1.5 px-3 py-2 text-xs sm:text-sm font-semibold rounded-xl bg-white hover:bg-slate-100 text-slate-700 border border-slate-200 transition cursor-pointer">
+            <svg class="w-4 h-4 text-indigo-600" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"/></svg>
+            <span>Export Backup</span>
+          </button>
+          <button id="home-import-btn" type="button"
+            class="inline-flex items-center gap-1.5 px-3 py-2 text-xs sm:text-sm font-semibold rounded-xl bg-white hover:bg-slate-100 text-slate-700 border border-slate-200 transition cursor-pointer">
+            <svg class="w-4 h-4 text-teal-600" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-8l-4-4m0 0L8 8m4-4v12"/></svg>
+            <span>Import</span>
+          </button>
+          <input id="home-import-input" type="file" accept="application/json" class="hidden" />
+          <button id="home-reset-all-btn" type="button"
+            class="px-3 py-2 text-xs sm:text-sm font-semibold rounded-xl bg-rose-50 hover:bg-rose-100 text-rose-700 border border-rose-200 transition cursor-pointer">
+            Reset All Data
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 sm:py-8 space-y-8">
+      <!-- PAPER 1 & PAPER 2 INTERACTIVE CARDS (Matching Sketch Layout) -->
+      <div class="grid grid-cols-1 xl:grid-cols-2 gap-7 items-start">
+        <!-- PAPER 1 CARD -->
+        <section aria-labelledby="home-p1-heading" class="bg-white rounded-2xl border border-slate-200/90 shadow-soft overflow-hidden">
+          <div class="p-5 sm:p-6 bg-gradient-to-r from-indigo-50/80 via-white to-white border-b border-slate-100">
+            <div class="flex flex-wrap items-center justify-between gap-3">
+              <div>
+                <div class="inline-flex items-center gap-2">
+                  <span class="px-2.5 py-0.5 rounded-md text-xs font-bold uppercase tracking-wider bg-indigo-600 text-white">
+                    Paper 1
+                  </span>
+                  <h2 id="home-p1-heading" class="text-lg sm:text-xl font-bold text-slate-900">
+                    Completion Status
+                  </h2>
+                </div>
+                <p class="text-xs sm:text-sm text-slate-500 mt-1">Click ODIA or ENGLISH to open its full syllabus checklist</p>
+              </div>
+              <div class="text-right">
+                <span id="home-p1-pct" class="text-2xl sm:text-3xl font-extrabold text-indigo-600 tabular-nums">0%</span>
+                <p class="text-[11px] font-medium text-slate-400">Paper 1 Avg</p>
+              </div>
+            </div>
+            <div class="mt-4 w-full h-2.5 rounded-full bg-slate-100 overflow-hidden">
+              <div id="home-p1-bar" class="h-full bg-indigo-600 progress-fill" style="width: 0%"></div>
+            </div>
+          </div>
+
+          <div id="home-p1-list" class="p-5 sm:p-6 space-y-4">
+            <!-- Populated dynamically -->
+          </div>
+        </section>
+
+        <!-- PAPER 2 CARD -->
+        <section aria-labelledby="home-p2-heading" class="bg-white rounded-2xl border border-slate-200/90 shadow-soft overflow-hidden">
+          <div class="p-5 sm:p-6 bg-gradient-to-r from-violet-50/80 via-white to-white border-b border-slate-100">
+            <div class="flex flex-wrap items-center justify-between gap-3">
+              <div>
+                <div class="inline-flex items-center gap-2">
+                  <span class="px-2.5 py-0.5 rounded-md text-xs font-bold uppercase tracking-wider bg-violet-600 text-white">
+                    Paper 2
+                  </span>
+                  <h2 id="home-p2-heading" class="text-lg sm:text-xl font-bold text-slate-900">
+                    Completion Status
+                  </h2>
+                </div>
+                <p class="text-xs sm:text-sm text-slate-500 mt-1">Click GS, Math, Reason, or Comput to open its tracker</p>
+              </div>
+              <div class="text-right">
+                <span id="home-p2-pct" class="text-2xl sm:text-3xl font-extrabold text-violet-600 tabular-nums">0%</span>
+                <p class="text-[11px] font-medium text-slate-400">Paper 2 Avg</p>
+              </div>
+            </div>
+            <div class="mt-4 w-full h-2.5 rounded-full bg-slate-100 overflow-hidden">
+              <div id="home-p2-bar" class="h-full bg-violet-600 progress-fill" style="width: 0%"></div>
+            </div>
+          </div>
+
+          <div id="home-p2-list" class="p-5 sm:p-6 space-y-4">
+            <!-- Populated dynamically -->
+          </div>
+        </section>
+      </div>
+
+      <!-- BOTTOM ANALYTICS SECTION (Matching Sketch: Percentage of Completion vs Remaining & Completed vs Incompleted) -->
+      <section aria-label="Overall Completion Analytics" class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+        <!-- Percentage of Completion vs Remaining Card -->
+        <div class="lg:col-span-7 bg-white rounded-2xl border border-slate-200/90 shadow-soft p-5 sm:p-6 flex flex-col sm:flex-row items-center gap-6">
+          <!-- SVG Ring Gauge -->
+          <div class="relative w-36 h-36 shrink-0 flex items-center justify-center">
+            <svg class="w-full h-full -rotate-90" viewBox="0 0 120 120">
+              <circle cx="60" cy="60" r="50" fill="none" stroke="#f1f5f9" stroke-width="12" />
+              <circle
+                id="home-overall-ring"
+                cx="60"
+                cy="60"
+                r="50"
+                fill="none"
+                stroke="#4f46e5"
+                stroke-width="12"
+                stroke-linecap="round"
+                stroke-dasharray="314.159"
+                stroke-dashoffset="314.159"
+                class="ring-transition"
+              />
+            </svg>
+            <div class="absolute inset-0 flex flex-col items-center justify-center text-center">
+              <span id="home-ring-pct" class="text-3xl font-extrabold text-slate-900 tabular-nums">0%</span>
+              <span class="text-[11px] font-semibold uppercase tracking-wider text-slate-400">Overall</span>
+            </div>
+          </div>
+
+          <div class="flex-1 w-full space-y-4">
+            <div>
+              <h2 class="text-base sm:text-lg font-bold text-slate-900">
+                Percentage of Completion <span class="text-slate-400 font-normal">vs</span> Remaining
+              </h2>
+              <p class="text-xs sm:text-sm text-slate-500">
+                Weighted across <strong id="home-total-items-label" class="text-slate-800">0</strong> total lessons &amp; topics across all 6 subjects.
+              </p>
+            </div>
+
+            <div class="grid grid-cols-2 gap-3">
+              <div class="rounded-xl bg-indigo-50/80 border border-indigo-100 p-3.5">
+                <div class="flex items-center justify-between">
+                  <span class="text-xs font-bold uppercase tracking-wider text-indigo-700">Percentage of Completion</span>
+                  <span class="w-2.5 h-2.5 rounded-full bg-indigo-600"></span>
+                </div>
+                <p id="home-completion-pct" class="text-2xl font-extrabold text-indigo-950 mt-1 tabular-nums">0%</p>
+                <p id="home-completion-items" class="text-xs text-indigo-700/80 mt-0.5 tabular-nums">0 items done</p>
+              </div>
+
+              <div class="rounded-xl bg-amber-50/80 border border-amber-200/70 p-3.5">
+                <div class="flex items-center justify-between">
+                  <span class="text-xs font-bold uppercase tracking-wider text-amber-800">Remaining</span>
+                  <span class="w-2.5 h-2.5 rounded-full bg-amber-500"></span>
+                </div>
+                <p id="home-remaining-pct" class="text-2xl font-extrabold text-amber-950 mt-1 tabular-nums">100%</p>
+                <p id="home-remaining-items" class="text-xs text-amber-800/80 mt-0.5 tabular-nums">0 items left</p>
+              </div>
+            </div>
+
+            <!-- Combined Share Bar + Paper 1 vs Paper 2 Comparison -->
+            <div>
+              <div class="flex justify-between text-xs font-medium text-slate-500 mb-1.5">
+                <span>Completed (<span id="home-share-done">0%</span>)</span>
+                <span>Paper 1: <strong id="home-mini-p1" class="text-indigo-700">0%</strong> • Paper 2: <strong id="home-mini-p2" class="text-violet-700">0%</strong></span>
+                <span>Remaining (<span id="home-share-rem">100%</span>)</span>
+              </div>
+              <div class="w-full h-3 rounded-full bg-amber-100 overflow-hidden flex">
+                <div id="home-overall-bar" class="h-full bg-indigo-600 progress-fill" style="width: 0%"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Completed vs Incompleted Subjects List & Count Card -->
+        <div class="lg:col-span-5 bg-white rounded-2xl border border-slate-200/90 shadow-soft p-5 sm:p-6 flex flex-col justify-between gap-4">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <h2 class="text-base sm:text-lg font-bold text-slate-900">Completed vs Incompleted</h2>
+              <span id="home-subj-ratio-badge" class="text-xs font-bold px-2.5 py-1 rounded-full bg-slate-100 text-slate-700 tabular-nums">
+                0 / 6 Completed
+              </span>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+              <!-- Completed Box -->
+              <div class="rounded-xl border border-emerald-200/80 bg-emerald-50/50 p-3.5">
+                <div class="flex items-center justify-between text-emerald-800 text-xs font-bold uppercase tracking-wider">
+                  <span>✓ Completed</span>
+                  <span id="home-completed-count" class="text-base font-extrabold text-emerald-950 tabular-nums">0</span>
+                </div>
+                <ul id="home-completed-list" class="mt-2.5 space-y-1.5 text-xs">
+                  <!-- Populated dynamically -->
+                </ul>
+              </div>
+
+              <!-- Incompleted Box -->
+              <div class="rounded-xl border border-slate-200 bg-slate-50/70 p-3.5">
+                <div class="flex items-center justify-between text-slate-700 text-xs font-bold uppercase tracking-wider">
+                  <span>⏳ Incompleted</span>
+                  <span id="home-incompleted-count" class="text-base font-extrabold text-slate-900 tabular-nums">6</span>
+                </div>
+                <ul id="home-incompleted-list" class="mt-2.5 space-y-1.5 text-xs">
+                  <!-- Populated dynamically -->
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="pt-3 border-t border-slate-100 flex items-center justify-between text-xs text-slate-500">
+            <span>Synced automatically via browser storage</span>
+            <span class="inline-flex items-center gap-1.5 text-emerald-700 font-medium">
+              <span class="w-2 h-2 rounded-full bg-emerald-500"></span> Live Sync Active
+            </span>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- =========================================================================
+       VIEW 2: ODIA GRAMMAR TRACKER (#odia)
+       ========================================================================= -->
+  <div id="view-odia" class="app-view hidden">
+    <div class="odia-container">
+      <div class="odia-header">
+        <h1>ଓଡ଼ିଆ ବ୍ୟାକରଣ ଅଧ୍ୟୟନ ଟ୍ରାକର୍</h1>
+        <p>Odia Grammar Syllabus Completion Tracker — Click any lesson to mark complete</p>
+        <div class="odia-progress-container">
+          <div class="odia-progress-bar" id="odiaProgressBar"></div>
+        </div>
+        <div class="odia-progress-text" id="odiaProgressText">0% Completed</div>
+      </div>
+
+      <div class="odia-controls">
+        <form class="odia-add-form" id="odiaAddLessonForm">
+          <input type="text" id="odiaNewLessonInput" placeholder="ନୂଆ ବିଷୟ ଯୋଡ଼ନ୍ତୁ (Add custom topic)..." required />
+          <button type="submit" class="odia-btn odia-btn-primary">+ Add Topic</button>
+        </form>
+        <button type="button" class="odia-btn odia-btn-reset" id="odiaResetBtn">↺ Reset All</button>
+      </div>
+
+      <div id="odiaSyllabusContainer"></div>
+
+      <div class="odia-status-footer">
+        <div class="odia-status-header">📊 ଅଧ୍ୟୟନ ସ୍ଥିତି (Study Completion Status)</div>
+        <div class="odia-stats-grid">
+          <div class="odia-stat-box odia-stat-total">
+            <div class="odia-stat-value" id="odiaTotalCount">18</div>
+            <div class="odia-stat-label">Total Lessons <span class="odia-stat-odia">(ମୋଟ ବିଷୟ)</span></div>
+          </div>
+          <div class="odia-stat-box odia-stat-completed">
+            <div class="odia-stat-value" id="odiaCompletedCount">0</div>
+            <div class="odia-stat-label">Completed Lessons <span class="odia-stat-odia">(ସମ୍ପୂର୍ଣ୍ଣ ହୋଇଛି)</span></div>
+          </div>
+          <div class="odia-stat-box odia-stat-remaining">
+            <div class="odia-stat-value" id="odiaRemainingCount">18</div>
+            <div class="odia-stat-label">Remaining Lessons <span class="odia-stat-odia">(ବାକି ଅଛି)</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================================
+       VIEW 3: ENGLISH GRAMMAR COMPLETION TRACKER (#english)
+       ========================================================================= -->
+  <div id="view-english" class="app-view hidden">
+    <div class="eng-header">
+      <div class="eng-wrap">
+        <h1>English Grammar Completion Tracker</h1>
+        <p>Track all 79 video lessons, one lesson at a time.</p>
+        <div class="eng-topline">
+          <span class="eng-pill">15 grammar sections</span>
+          <span class="eng-pill">Progress saves automatically &amp; syncs to Home</span>
+        </div>
+      </div>
+    </div>
+    <div class="eng-main">
+      <div class="eng-toolbar">
+        <div>
+          <strong>Your lesson checklist</strong><br />
+          <span>Tap a lesson to mark it complete (❌). Tap again to undo.</span>
+        </div>
+        <button class="eng-reset" id="engResetBtn" type="button">Reset All</button>
+      </div>
+      <div id="engLessonSections"></div>
+    </div>
+    <div class="eng-footer" aria-label="English progress">
+      <div class="eng-stats">
+        <div class="eng-statrow">
+          <div class="eng-stat"><small>Total Lessons</small><strong id="engTotal">79</strong></div>
+          <div class="eng-stat"><small>Completed</small><strong id="engCompleted">0</strong></div>
+          <div class="eng-stat"><small>Remaining</small><strong id="engRemaining">79</strong></div>
+          <div class="eng-stat"><small>Completion</small><strong id="engPercentage">0%</strong></div>
+        </div>
+        <div class="eng-progressline" role="progressbar" aria-label="Lesson completion" aria-valuemin="0" aria-valuemax="79" aria-valuenow="0" id="engProgressbar">
+          <div class="eng-progressfill" id="engProgressFill"></div>
+        </div>
+        <div class="eng-progressmeta">
+          <span id="engProgressText">0 of 79 lessons completed</span>
+          <span id="engRemainingText">79 to go</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================================
+       VIEW 4: INDIAN & ODISHA GS STUDY TRACKER (#gs)
+       ========================================================================= -->
+  <div id="view-gs" class="app-view hidden bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-slate-100 min-h-[calc(100vh-57px)] transition-colors duration-200">
+    <div class="h-2 w-full bg-gradient-to-r from-indigo-600 via-teal-500 to-fuchsia-600"></div>
+
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-6 sm:py-10">
+      <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 mb-8">
+        <div>
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-indigo-100 dark:bg-indigo-950/80 text-indigo-700 dark:text-indigo-300 text-xs font-semibold mb-2 border border-indigo-200 dark:border-indigo-800/70">
+            <span class="w-2 h-2 rounded-full bg-indigo-500 animate-pulse"></span>
+            Comprehensive Syllabus &amp; Monthly Current Affairs
+          </div>
+          <h1 class="text-2xl sm:text-4xl font-extrabold tracking-tight bg-gradient-to-r from-indigo-950 via-indigo-800 to-teal-700 dark:from-white dark:via-indigo-200 dark:to-teal-300 bg-clip-text text-transparent">
+            Indian &amp; Odisha GS Tracker
+          </h1>
+          <p class="text-sm sm:text-base text-slate-600 dark:text-slate-400 mt-1">
+            Tap any topic card to cycle status: <span class="font-semibold text-slate-700 dark:text-slate-300">Not Started</span> → <span class="font-semibold text-amber-600 dark:text-amber-400">In Progress</span> → <span class="font-semibold text-emerald-600 dark:text-emerald-400">Completed</span>
+          </p>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-2 self-start sm:self-center">
+          <button id="gsThemeToggleBtn" type="button" aria-label="Toggle Light or Dark Mode"
+            class="inline-flex items-center gap-2 px-3.5 py-2.5 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-slate-700 dark:text-slate-200 text-sm font-semibold shadow-sm hover:bg-slate-100 dark:hover:bg-slate-800 transition cursor-pointer">
+            <span id="gsThemeIcon">🌙</span>
+            <span id="gsThemeLabel" class="hidden sm:inline">Dark Mode</span>
+          </button>
+
+          <button id="gsExportBtn" type="button"
+            class="inline-flex items-center gap-1.5 px-3.5 py-2.5 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-slate-700 dark:text-slate-200 text-sm font-semibold shadow-sm hover:bg-slate-100 dark:hover:bg-slate-800 transition cursor-pointer">
+            <svg class="w-4 h-4 text-indigo-500" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"/></svg>
+            <span>Export</span>
+          </button>
+
+          <button id="gsImportBtn" type="button"
+            class="inline-flex items-center gap-1.5 px-3.5 py-2.5 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-slate-700 dark:text-slate-200 text-sm font-semibold shadow-sm hover:bg-slate-100 dark:hover:bg-slate-800 transition cursor-pointer">
+            <svg class="w-4 h-4 text-teal-500" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-8l-4-4m0 0L8 8m4-4v12"/></svg>
+            <span>Import</span>
+          </button>
+          <input id="gsImportFileInput" type="file" accept="application/json" class="hidden" />
+        </div>
+      </div>
+
+      <!-- Summary Dashboard Card -->
+      <section aria-label="Overall GS Study Progress"
+        class="bg-white dark:bg-slate-900/90 border border-slate-200/80 dark:border-slate-800 rounded-2xl p-5 sm:p-7 shadow-soft mb-8">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-5">
+          <div>
+            <div class="flex flex-wrap items-center gap-2.5">
+              <span id="gsMotivationBadge"
+                class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs sm:text-sm font-bold bg-indigo-100 text-indigo-800 dark:bg-indigo-900/60 dark:text-indigo-200">
+                🚀 Ready to Begin
+              </span>
+              <span id="gsSummaryFraction" class="text-sm font-medium text-slate-500 dark:text-slate-400">
+                0 of 32 topics completed
+              </span>
+            </div>
+            <p id="gsMotivationSubtext" class="text-xs sm:text-sm text-slate-500 dark:text-slate-400 mt-1.5">
+              Click any topic card once to mark it In Progress, or twice to mark it Completed.
+            </p>
+          </div>
+
+          <div class="flex items-baseline gap-2 sm:text-right">
+            <span id="gsOverallPercent" class="text-3xl sm:text-4xl font-extrabold text-emerald-600 dark:text-emerald-400 tabular-nums">0%</span>
+            <span class="text-xs font-semibold uppercase tracking-wider text-slate-400">Completed</span>
+          </div>
+        </div>
+
+        <div class="w-full h-4 bg-slate-100 dark:bg-slate-800 rounded-full overflow-hidden flex p-0.5 border border-slate-200/70 dark:border-slate-700/70" role="progressbar">
+          <div id="gsBarCompleted" class="h-full bg-gradient-to-r from-emerald-500 to-teal-400 rounded-l-full transition-all duration-300" style="width: 0%"></div>
+          <div id="gsBarInProgress" class="h-full bg-gradient-to-r from-amber-400 to-orange-400 transition-all duration-300" style="width: 0%"></div>
+        </div>
+
+        <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4 mt-5">
+          <div class="rounded-xl p-3.5 bg-emerald-50/85 dark:bg-emerald-950/30 border border-emerald-200/80 dark:border-emerald-800/50 flex items-center justify-between">
+            <div>
+              <p class="text-xs font-semibold text-emerald-700 dark:text-emerald-300 uppercase tracking-wide">Completed</p>
+              <p id="gsStatCompleted" class="text-2xl font-extrabold text-emerald-800 dark:text-emerald-200 mt-0.5 tabular-nums">0</p>
+            </div>
+            <div class="w-10 h-10 rounded-xl bg-emerald-500/15 text-emerald-600 dark:text-emerald-400 flex items-center justify-center text-lg font-bold">✓</div>
+          </div>
+
+          <div class="rounded-xl p-3.5 bg-amber-50/85 dark:bg-amber-950/30 border border-amber-200/80 dark:border-amber-800/50 flex items-center justify-between">
+            <div>
+              <p class="text-xs font-semibold text-amber-700 dark:text-amber-300 uppercase tracking-wide">In Progress</p>
+              <p id="gsStatInProgress" class="text-2xl font-extrabold text-amber-800 dark:text-amber-200 mt-0.5 tabular-nums">0</p>
+            </div>
+            <div class="w-10 h-10 rounded-xl bg-amber-500/15 text-amber-600 dark:text-amber-400 flex items-center justify-center text-lg">⏳</div>
+          </div>
+
+          <div class="rounded-xl p-3.5 bg-slate-100/90 dark:bg-slate-800/60 border border-slate-200 dark:border-slate-700/70 flex items-center justify-between">
+            <div>
+              <p class="text-xs font-semibold text-slate-600 dark:text-slate-300 uppercase tracking-wide">Not Started</p>
+              <p id="gsStatNotStarted" class="text-2xl font-extrabold text-slate-800 dark:text-slate-100 mt-0.5 tabular-nums">32</p>
+            </div>
+            <div class="w-10 h-10 rounded-xl bg-slate-500/15 text-slate-600 dark:text-slate-300 flex items-center justify-center text-lg">○</div>
+          </div>
+
+          <div class="rounded-xl p-3.5 bg-indigo-50/85 dark:bg-indigo-950/30 border border-indigo-200/80 dark:border-indigo-800/50 flex items-center justify-between">
+            <div>
+              <p class="text-xs font-semibold text-indigo-700 dark:text-indigo-300 uppercase tracking-wide">Total Topics</p>
+              <p id="gsStatTotal" class="text-2xl font-extrabold text-indigo-900 dark:text-indigo-200 mt-0.5 tabular-nums">32</p>
+            </div>
+            <div class="w-10 h-10 rounded-xl bg-indigo-500/15 text-indigo-600 dark:text-indigo-400 flex items-center justify-center text-lg">📚</div>
+          </div>
+        </div>
+
+        <div class="flex flex-wrap items-center justify-between gap-3 pt-5 mt-5 border-t border-slate-100 dark:border-slate-800">
+          <div class="flex flex-wrap items-center gap-2">
+            <button id="gsMarkAllDoneBtn" type="button"
+              class="px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-emerald-600 hover:bg-emerald-700 text-white shadow-sm transition cursor-pointer">
+              ✓ Mark All Complete
+            </button>
+            <button id="gsResetProgressBtn" type="button"
+              class="px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-rose-50 hover:bg-rose-100 dark:bg-rose-950/50 dark:hover:bg-rose-900/60 text-rose-700 dark:text-rose-300 border border-rose-200/80 dark:border-rose-800/60 transition cursor-pointer">
+              ↺ Reset Progress
+            </button>
+          </div>
+          <span class="text-xs text-slate-400 dark:text-slate-500 flex items-center gap-1.5">
+            <span class="w-2 h-2 rounded-full bg-emerald-500"></span>
+            Saved automatically &amp; synced to Paper 2
+          </span>
+        </div>
+      </section>
+
+      <!-- Search, Filter Tabs & Add Topic Bar -->
+      <section class="bg-white dark:bg-slate-900/90 border border-slate-200/80 dark:border-slate-800 rounded-2xl p-4 sm:p-5 shadow-soft mb-8">
+        <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4">
+          <div id="gsFilterTabs" class="flex flex-wrap items-center gap-2" role="tablist">
+            <button type="button" data-filter="all" class="gs-filter-tab px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold transition cursor-pointer">
+              All <span class="ml-1 px-1.5 py-0.5 text-xs rounded-full bg-white/20" id="gsCountTabAll">32</span>
+            </button>
+            <button type="button" data-filter="not-started" class="gs-filter-tab px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold transition cursor-pointer">
+              Not Started <span class="ml-1 px-1.5 py-0.5 text-xs rounded-full bg-slate-200/80 dark:bg-slate-700" id="gsCountTabNotStarted">32</span>
+            </button>
+            <button type="button" data-filter="in-progress" class="gs-filter-tab px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold transition cursor-pointer">
+              In Progress <span class="ml-1 px-1.5 py-0.5 text-xs rounded-full bg-amber-200/70 dark:bg-amber-800/70" id="gsCountTabInProgress">0</span>
+            </button>
+            <button type="button" data-filter="completed" class="gs-filter-tab px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold transition cursor-pointer">
+              Completed <span class="ml-1 px-1.5 py-0.5 text-xs rounded-full bg-emerald-200/70 dark:bg-emerald-800/70" id="gsCountTabCompleted">0</span>
+            </button>
+          </div>
+
+          <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-2.5">
+            <div class="relative flex-1 sm:w-64">
+              <svg class="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35m0 0A7.5 7.5 0 104.5 4.5a7.5 7.5 0 0012.15 12.15z" />
+              </svg>
+              <input id="gsSearchInput" type="search" placeholder="Search topics, months, or notes..."
+                class="w-full pl-9 pr-8 py-2 rounded-xl bg-slate-50 dark:bg-slate-800/90 border border-slate-200 dark:border-slate-700 text-sm text-slate-800 dark:text-slate-100 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-indigo-500 transition" />
+              <button id="gsClearSearchBtn" type="button" aria-label="Clear search"
+                class="hidden absolute right-2.5 top-1/2 -translate-y-1/2 text-slate-400 hover:text-slate-600 dark:hover:text-slate-200 text-xs font-bold cursor-pointer">✕</button>
+            </div>
+
+            <button id="gsOpenAddTopicBtn" type="button"
+              class="inline-flex items-center justify-center gap-1.5 px-4 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-sm font-semibold shadow-sm transition cursor-pointer">
+              <span class="text-base leading-none">+</span>
+              <span>Add Topic</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <div id="gsSectionsContainer" class="space-y-8"></div>
+
+      <div id="gsEmptyState" class="hidden text-center py-14 px-4 bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 shadow-soft">
+        <div class="text-4xl mb-3">🔍</div>
+        <h3 class="text-lg font-bold text-slate-800 dark:text-slate-100">No matching topics found</h3>
+        <p class="text-sm text-slate-500 dark:text-slate-400 mt-1 max-w-md mx-auto">
+          No topics match your current filter or search term. Reset filters to view your full syllabus.
+        </p>
+        <button id="gsResetFiltersBtn" type="button"
+          class="mt-4 px-4 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-sm font-semibold transition cursor-pointer">
+          Show All Topics
+        </button>
+      </div>
+    </div>
+
+    <!-- GS Add Custom Topic Modal -->
+    <div id="gsAddTopicModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-slate-950/60 backdrop-blur-xs">
+      <div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl max-w-md w-full p-6 shadow-2xl">
+        <div class="flex items-center justify-between mb-4">
+          <h3 class="text-lg font-bold text-slate-900 dark:text-white">Add Custom Topic</h3>
+          <button id="gsCloseAddModalBtn" type="button" class="text-slate-400 hover:text-slate-600 dark:hover:text-slate-200 text-lg font-bold cursor-pointer">✕</button>
+        </div>
+        <form id="gsAddTopicForm" class="space-y-4">
+          <div>
+            <label for="gsNewTopicSection" class="block text-xs font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-1.5">Section</label>
+            <select id="gsNewTopicSection"
+              class="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-sm text-slate-800 dark:text-slate-100 focus:outline-none focus:ring-2 focus:ring-indigo-500">
+              <option value="indian-gs">Indian General Studies</option>
+              <option value="odisha-gs">Odisha History &amp; General Studies</option>
+              <option value="current-affairs">Current Affairs</option>
+            </select>
+          </div>
+          <div id="gsNewTopicSubheadWrapper">
+            <label for="gsNewTopicSubhead" class="block text-xs font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-1.5">Subheading Category</label>
+            <select id="gsNewTopicSubhead"
+              class="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-sm text-slate-800 dark:text-slate-100 focus:outline-none focus:ring-2 focus:ring-indigo-500">
+            </select>
+          </div>
+          <div>
+            <label for="gsNewTopicTitle" class="block text-xs font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-1.5">Topic Name</label>
+            <input id="gsNewTopicTitle" type="text" required maxlength="80" placeholder="e.g., Odisha Schemes & Policies"
+              class="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-sm text-slate-800 dark:text-slate-100 focus:outline-none focus:ring-2 focus:ring-indigo-500" />
+          </div>
+          <div>
+            <label for="gsNewTopicNote" class="block text-xs font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-1.5">Revision Note (Optional)</label>
+            <input id="gsNewTopicNote" type="text" maxlength="160" placeholder="e.g., State Budget Highlights + MCQs"
+              class="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-sm text-slate-800 dark:text-slate-100 focus:outline-none focus:ring-2 focus:ring-indigo-500" />
+          </div>
+          <div class="flex justify-end gap-2.5 pt-2">
+            <button id="gsCancelAddModalBtn" type="button"
+              class="px-4 py-2 rounded-xl text-sm font-semibold bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 transition cursor-pointer">
+              Cancel
+            </button>
+            <button type="submit"
+              class="px-4 py-2 rounded-xl text-sm font-semibold bg-indigo-600 hover:bg-indigo-700 text-white shadow-sm transition cursor-pointer">
+              Add Topic
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <!-- GS Study Note & Status Modal -->
+    <div id="gsNoteModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-slate-950/60 backdrop-blur-xs">
+      <div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl max-w-md w-full p-6 shadow-2xl">
+        <div class="flex items-center justify-between mb-2">
+          <span class="text-xs font-bold uppercase tracking-wider text-indigo-600 dark:text-indigo-400">Study Note &amp; Status</span>
+          <button id="gsCloseNoteModalBtn" type="button" class="text-slate-400 hover:text-slate-600 dark:hover:text-slate-200 text-lg font-bold cursor-pointer">✕</button>
+        </div>
+        <h3 id="gsNoteModalTopicTitle" class="text-lg font-bold text-slate-900 dark:text-white mb-4">Topic Name</h3>
+        <form id="gsNoteForm" class="space-y-4">
+          <div>
+            <label class="block text-xs font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-1.5">Current Status</label>
+            <div class="grid grid-cols-3 gap-2" id="gsNoteModalStatusGroup">
+              <button type="button" data-modal-status="not-started" class="gs-modal-status-btn py-2 px-2 rounded-xl text-xs font-bold border transition cursor-pointer">○ Not Started</button>
+              <button type="button" data-modal-status="in-progress" class="gs-modal-status-btn py-2 px-2 rounded-xl text-xs font-bold border transition cursor-pointer">⏳ In Progress</button>
+              <button type="button" data-modal-status="completed" class="gs-modal-status-btn py-2 px-2 rounded-xl text-xs font-bold border transition cursor-pointer">✓ Completed</button>
+            </div>
+          </div>
+          <div>
+            <label for="gsNoteTextarea" class="block text-xs font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-1.5">Revision Notes / Book Reference</label>
+            <textarea id="gsNoteTextarea" rows="3" maxlength="300" placeholder="Add book chapters, revision dates, or key reminders..."
+              class="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-sm text-slate-800 dark:text-slate-100 focus:outline-none focus:ring-2 focus:ring-indigo-500"></textarea>
+          </div>
+          <div class="flex justify-end gap-2.5 pt-1">
+            <button id="gsCancelNoteModalBtn" type="button"
+              class="px-4 py-2 rounded-xl text-sm font-semibold bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 transition cursor-pointer">
+              Cancel
+            </button>
+            <button type="submit"
+              class="px-4 py-2 rounded-xl text-sm font-semibold bg-indigo-600 hover:bg-indigo-700 text-white shadow-sm transition cursor-pointer">
+              Save Changes
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================================
+       VIEW 5: MATHEMATICS / QUANTITATIVE APTITUDE TRACKER (#math)
+       ========================================================================= -->
+  <div id="view-math" class="app-view sys-tracker-view hidden">
+    <div class="sys-container">
+      <div class="sys-header">
+        <div class="sys-header-top">
+          <div>
+            <h1>Quantitative Aptitude – Systematic Syllabus</h1>
+            <p class="sys-subtitle">Structured into 4 progressive modules with built-in progress &amp; revision notes tracker</p>
+          </div>
+          <div class="sys-controls">
+            <input type="text" id="mathSearchInput" placeholder="Search topic or concept..." />
+            <select id="mathFilterSelect">
+              <option value="all">All Topics (19)</option>
+              <option value="pending">Pending Only</option>
+              <option value="completed">Completed Only</option>
+            </select>
+            <button class="sys-btn" type="button" onclick="window.print()">Print / Save PDF</button>
+            <button class="sys-btn" type="button" id="mathResetBtn">Reset</button>
+          </div>
+        </div>
+
+        <div class="sys-progress-wrapper">
+          <div class="sys-progress-stats">
+            <span id="mathProgressLabel">Overall Completion: 0 / 19 Topics</span>
+            <span id="mathProgressPercent">0%</span>
+          </div>
+          <div class="sys-progress-bar-bg">
+            <div class="sys-progress-bar-fill" id="mathProgressBarFill"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="sys-module-grid" id="mathSyllabusContainer"></div>
+    </div>
+  </div>
+
+  <!-- =========================================================================
+       VIEW 6: REASONING TRACKER (#reason)
+       ========================================================================= -->
+  <div id="view-reason" class="app-view sys-tracker-view hidden">
+    <div class="sys-container">
+      <div class="sys-header">
+        <div class="sys-header-top">
+          <div>
+            <h1>Reasoning – Systematic Syllabus</h1>
+            <p class="sys-subtitle">Structured into 3 progressive modules with built-in progress &amp; revision notes tracker</p>
+          </div>
+          <div class="sys-controls">
+            <input type="text" id="reasonSearchInput" placeholder="Search topic or concept..." />
+            <select id="reasonFilterSelect">
+              <option value="all">All Topics (13)</option>
+              <option value="pending">Pending Only</option>
+              <option value="completed">Completed Only</option>
+            </select>
+            <button class="sys-btn" type="button" onclick="window.print()">Print / Save PDF</button>
+            <button class="sys-btn" type="button" id="reasonResetBtn">Reset</button>
+          </div>
+        </div>
+
+        <div class="sys-progress-wrapper">
+          <div class="sys-progress-stats">
+            <span id="reasonProgressLabel">Overall Completion: 0 / 13 Topics</span>
+            <span id="reasonProgressPercent">0%</span>
+          </div>
+          <div class="sys-progress-bar-bg">
+            <div class="sys-progress-bar-fill" id="reasonProgressBarFill"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="sys-module-grid" id="reasonSyllabusContainer"></div>
+    </div>
+  </div>
+
+  <!-- =========================================================================
+       VIEW 7: COMPUTER AWARENESS TRACKER (#comput)
+       ========================================================================= -->
+  <div id="view-comput" class="app-view sys-tracker-view hidden">
+    <div class="sys-container">
+      <div class="sys-header">
+        <div class="sys-header-top">
+          <div>
+            <h1>Computer Awareness – Systematic Syllabus</h1>
+            <p class="sys-subtitle">Structured into 2 core modules covering Fundamentals, MS Office, Networking &amp; Cyber Security</p>
+          </div>
+          <div class="sys-controls">
+            <input type="text" id="computSearchInput" placeholder="Search topic or concept..." />
+            <select id="computFilterSelect">
+              <option value="all">All Topics (8)</option>
+              <option value="pending">Pending Only</option>
+              <option value="completed">Completed Only</option>
+            </select>
+            <button class="sys-btn" type="button" onclick="window.print()">Print / Save PDF</button>
+            <button class="sys-btn" type="button" id="computResetBtn">Reset</button>
+          </div>
+        </div>
+
+        <div class="sys-progress-wrapper">
+          <div class="sys-progress-stats">
+            <span id="computProgressLabel">Overall Completion: 0 / 8 Topics</span>
+            <span id="computProgressPercent">0%</span>
+          </div>
+          <div class="sys-progress-bar-bg">
+            <div class="sys-progress-bar-fill" id="computProgressBarFill"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="sys-module-grid" id="computSyllabusContainer"></div>
+    </div>
+  </div>
+
+  <script>
+    (() => {
+      // =========================================================================
+      // SHARED UTILITIES: TOAST, MODAL, HTML ESCAPE
+      // =========================================================================
+      function escapeHtml(str) {
+        return String(str)
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;')
+          .replace(/'/g, '&#39;');
+      }
+
+      function showToast(message, type = 'info') {
+        const container = document.getElementById('global-toast-container');
+        if (!container) return;
+        const colors = {
+          success: 'bg-emerald-600 text-white border-emerald-700',
+          amber: 'bg-amber-600 text-white border-amber-700',
+          danger: 'bg-rose-600 text-white border-rose-700',
+          info: 'bg-slate-900 text-white border-slate-800'
+        };
+        const toast = document.createElement('div');
+        toast.className = `pointer-events-auto px-4 py-2.5 rounded-xl border shadow-lg text-xs sm:text-sm font-semibold flex items-center justify-between gap-3 transition-all duration-300 translate-y-2 opacity-0 ${colors[type] || colors.info}`;
+        toast.textContent = message;
+        container.appendChild(toast);
+
+        requestAnimationFrame(() => toast.classList.remove('translate-y-2', 'opacity-0'));
+        setTimeout(() => {
+          toast.classList.add('opacity-0', 'translate-y-2');
+          setTimeout(() => toast.remove(), 300);
+        }, 2400);
+      }
+
+      let activeConfirmCallback = null;
+      function openConfirm({ title, message, confirmText = 'Confirm', icon = '⚠️', onConfirm }) {
+        document.getElementById('gcm-title').textContent = title;
+        document.getElementById('gcm-message').textContent = message;
+        document.getElementById('gcm-proceed').textContent = confirmText;
+        document.getElementById('gcm-icon').textContent = icon;
+        activeConfirmCallback = onConfirm;
+        const modal = document.getElementById('global-confirm-modal');
+        modal.classList.remove('hidden');
+        modal.classList.add('flex');
+      }
+
+      function closeConfirm() {
+        const modal = document.getElementById('global-confirm-modal');
+        modal.classList.add('hidden');
+        modal.classList.remove('flex');
+        activeConfirmCallback = null;
+      }
+
+      document.getElementById('gcm-cancel').addEventListener('click', closeConfirm);
+      document.getElementById('gcm-proceed').addEventListener('click', () => {
+        if (typeof activeConfirmCallback === 'function') activeConfirmCallback();
+        closeConfirm();
+      });
+
+      // =========================================================================
+      // MODULE 1: ODIA GRAMMAR TRACKER (Storage: 'odia_grammar_tracker_v1')
+      // =========================================================================
+      const ODIA_STORAGE_KEY = 'odia_grammar_tracker_v1';
+      const ODIA_DEFAULT_LESSONS = [
+        { id: 1, title: "ବର୍ଣ୍ଣ", category: "ଧ୍ୱନି ଓ ଶବ୍ଦ ବିଚାର (Foundations)", color: "#4f46e5", bg: "#eef2ff", completed: false },
+        { id: 2, title: "ଶବ୍ଦ", category: "ଧ୍ୱନି ଓ ଶବ୍ଦ ବିଚାର (Foundations)", color: "#4f46e5", bg: "#eef2ff", completed: false },
+        { id: 3, title: "ବିଶେଷ୍ୟ", category: "ପଦ ପ୍ରକରଣ (Parts of Speech)", color: "#0284c7", bg: "#e0f2fe", completed: false },
+        { id: 4, title: "ବିଶେଷଣ", category: "ପଦ ପ୍ରକରଣ (Parts of Speech)", color: "#0284c7", bg: "#e0f2fe", completed: false },
+        { id: 5, title: "ସର୍ବନାମ", category: "ପଦ ପ୍ରକରଣ (Parts of Speech)", color: "#0284c7", bg: "#e0f2fe", completed: false },
+        { id: 6, title: "ଅବ୍ୟୟ । ଉପସର୍ଗ", category: "ପଦ ପ୍ରକରଣ (Parts of Speech)", color: "#0284c7", bg: "#e0f2fe", completed: false },
+        { id: 7, title: "କ୍ରିୟା", category: "ପଦ ପ୍ରକରଣ (Parts of Speech)", color: "#0284c7", bg: "#e0f2fe", completed: false },
+        { id: 8, title: "କାରକ । ବିଭକ୍ତି", category: "ପଦ ପ୍ରକରଣ (Parts of Speech)", color: "#0284c7", bg: "#e0f2fe", completed: false },
+        { id: 9, title: "କ୍ରିୟା ବିଶେଷଣ", category: "ପଦ ପ୍ରକରଣ (Parts of Speech)", color: "#0284c7", bg: "#e0f2fe", completed: false },
+        { id: 10, title: "କ୍ରିୟାଜ ବିଶେଷଣ", category: "ପଦ ପ୍ରକରଣ (Parts of Speech)", color: "#0284c7", bg: "#e0f2fe", completed: false },
+        { id: 11, title: "ସନ୍ଧି", category: "ଶବ୍ଦ ଗଠନ ଓ ବାକ୍ୟ (Structure & Syntax)", color: "#9333ea", bg: "#f3e8ff", completed: false },
+        { id: 12, title: "ସମାସ", category: "ଶବ୍ଦ ଗଠନ ଓ ବାକ୍ୟ (Structure & Syntax)", color: "#9333ea", bg: "#f3e8ff", completed: false },
+        { id: 13, title: "ବାକ୍ୟ ଓ ବାଚ୍ୟ", category: "ଶବ୍ଦ ଗଠନ ଓ ବାକ୍ୟ (Structure & Syntax)", color: "#9333ea", bg: "#f3e8ff", completed: false },
+        { id: 14, title: "ପ୍ରତିଶବ୍ଦ", category: "ଶବ୍ଦଭଣ୍ଡାର ଓ ପ୍ରୟୋଗ (Vocabulary & Idioms)", color: "#e11d48", bg: "#ffe4e6", completed: false },
+        { id: 15, title: "ବିପରୀତ", category: "ଶବ୍ଦଭଣ୍ଡାର ଓ ପ୍ରୟୋଗ (Vocabulary & Idioms)", color: "#e11d48", bg: "#ffe4e6", completed: false },
+        { id: 16, title: "ଶୁଦ୍ଧଶବ୍ଦ", category: "ଶବ୍ଦଭଣ୍ଡାର ଓ ପ୍ରୟୋଗ (Vocabulary & Idioms)", color: "#e11d48", bg: "#ffe4e6", completed: false },
+        { id: 17, title: "ଏକପଦୀକରଣ", category: "ଶବ୍ଦଭଣ୍ଡାର ଓ ପ୍ରୟୋଗ (Vocabulary & Idioms)", color: "#e11d48", bg: "#ffe4e6", completed: false },
+        { id: 18, title: "ରୂଢ଼ି . ଲୋକବାଣୀ", category: "ଶବ୍ଦଭଣ୍ଡାର ଓ ପ୍ରୟୋଗ (Vocabulary & Idioms)", color: "#e11d48", bg: "#ffe4e6", completed: false }
+      ];
+
+      let odiaLessons = [];
+      function loadOdia() {
+        try {
+          const parsed = JSON.parse(localStorage.getItem(ODIA_STORAGE_KEY));
+          odiaLessons = Array.isArray(parsed) && parsed.length > 0 ? parsed : structuredClone(ODIA_DEFAULT_LESSONS);
+        } catch (_) {
+          odiaLessons = structuredClone(ODIA_DEFAULT_LESSONS);
+        }
+      }
+      function saveOdia() {
+        try { localStorage.setItem(ODIA_STORAGE_KEY, JSON.stringify(odiaLessons)); } catch (_) {}
+      }
+      function getOdiaSummary() {
+        const total = odiaLessons.length;
+        const done = odiaLessons.filter(l => l.completed).length;
+        const pct = total === 0 ? 0 : Math.round((done / total) * 100);
+        return { done, total, remaining: total - done, pct };
+      }
+      function renderOdia() {
+        const container = document.getElementById('odiaSyllabusContainer');
+        if (!container) return;
+        container.innerHTML = '';
+
+        const categories = [...new Set(odiaLessons.map(l => l.category))];
+        categories.forEach(cat => {
+          const catLessons = odiaLessons.filter(l => l.category === cat);
+          const catCompleted = catLessons.filter(l => l.completed).length;
+
+          const section = document.createElement('div');
+          section.className = 'odia-cat-section';
+
+          const title = document.createElement('div');
+          title.className = 'odia-cat-title';
+          title.style.borderLeftColor = catLessons[0].color;
+          title.innerHTML = `
+            <span>${escapeHtml(cat)}</span>
+            <span class="odia-cat-badge" style="color:${catLessons[0].color}; background:${catLessons[0].bg}">
+              ${catCompleted}/${catLessons.length}
+            </span>
+          `;
+
+          const grid = document.createElement('div');
+          grid.className = 'odia-lesson-grid';
+
+          catLessons.forEach(lesson => {
+            const card = document.createElement('div');
+            card.className = `odia-lesson-card ${lesson.completed ? 'completed' : ''}`;
+            card.style.setProperty('--cat-color', lesson.color);
+            card.style.setProperty('--cat-bg', lesson.bg);
+            card.addEventListener('click', () => {
+              lesson.completed = !lesson.completed;
+              saveOdia();
+              renderOdia();
+              syncAllDashboards();
+            });
+
+            card.innerHTML = `
+              <div class="odia-lesson-info">
+                <div class="odia-lesson-number">${lesson.id}</div>
+                <div class="odia-lesson-name">${escapeHtml(lesson.title)}</div>
+              </div>
+              <div class="odia-check-icon">✓</div>
+            `;
+            grid.appendChild(card);
+          });
+
+          section.appendChild(title);
+          section.appendChild(grid);
+          container.appendChild(section);
+        });
+
+        const stats = getOdiaSummary();
+        document.getElementById('odiaTotalCount').textContent = stats.total;
+        document.getElementById('odiaCompletedCount').textContent = stats.done;
+        document.getElementById('odiaRemainingCount').textContent = stats.remaining;
+        document.getElementById('odiaProgressBar').style.width = `${stats.pct}%`;
+        document.getElementById('odiaProgressText').textContent = `${stats.pct}% Completed (${stats.done}/${stats.total})`;
+      }
+
+      document.getElementById('odiaAddLessonForm').addEventListener('submit', (e) => {
+        e.preventDefault();
+        const input = document.getElementById('odiaNewLessonInput');
+        const text = input.value.trim();
+        if (!text) return;
+        const nextId = odiaLessons.length > 0 ? Math.max(...odiaLessons.map(l => l.id)) + 1 : 1;
+        odiaLessons.push({
+          id: nextId,
+          title: text,
+          category: "ଅତିରିକ୍ତ ବିଷୟ (Custom Topics)",
+          color: "#0d9488",
+          bg: "#ccfbf1",
+          completed: false
+        });
+        input.value = '';
+        saveOdia();
+        renderOdia();
+        syncAllDashboards();
+        showToast('Added custom Odia topic', 'success');
+      });
+
+      document.getElementById('odiaResetBtn').addEventListener('click', () => {
+        openConfirm({
+          title: 'Reset Odia Grammar Tracker?',
+          message: 'Are you sure you want to reset all Odia progress? (ସମସ୍ତ ତଥ୍ୟ ପୁନଃସେଟ୍ କରିବେ କି?)',
+          confirmText: 'Reset Odia',
+          onConfirm: () => {
+            odiaLessons = structuredClone(ODIA_DEFAULT_LESSONS);
+            saveOdia();
+            renderOdia();
+            syncAllDashboards();
+            showToast('Odia progress reset to 0%', 'info');
+          }
+        });
+      });
+
+      // =========================================================================
+      // MODULE 2: ENGLISH GRAMMAR TRACKER (Storage: 'englishGrammarCompletionTracker_v1')
+      // =========================================================================
+      const ENG_STORAGE_KEY = 'englishGrammarCompletionTracker_v1';
+      const ENG_TOPICS = [
+        ["A. Parts of Speech", ["Parts Of Speech - 1","Parts Of Speech - 2","Parts Of Speech - 3","Parts Of Speech - 4"]],
+        ["B. Conjunction", ["Conjunction - 1","Conjunction - 2","Conjunction - 3","Conjunction - 4","Conjunction - 5","Conjunction - 6"]],
+        ["C. Subject–Verb Agreement", ["Subject - Verb - Agreement - 1","Subject - Verb - Agreement - 2","Subject - Verb - Agreement - 3","Subject - Verb - Agreement - 4","Subject - Verb - Agreement - 5","Subject - Verb - Agreement - 6","Subject - Verb - Agreement - 7"]],
+        ["D. Verb", ["Verb - 1","Verb - 2","Verb - 3","Verb - 4","Verb - 5","Verb - 6","Verb - 7","Verb - 8","Verb - 9","Verb - 10","Verb - 11","Verb - 12","Verb - 13","Verb - 14","Verb - 15","Verb - 16","Verb - 17"]],
+        ["E. Tense", ["Tense - 1","Tense - 2","Tense - 3","Tense - 4","Tense - 5","Tense - 6","Tense - 7"]],
+        ["F. Other Grammar Topics", ["Superfluous Expression","Conditional Sentences"]],
+        ["G. Voice", ["Voice - 1","Voice - 2","Voice - 3","Voice - 4","Voice - 5"]],
+        ["H. Narration", ["Narration - 1","Narration - 2","Narration - 3","Narration - 4","Narration - 5 + Question Tag - 1"]],
+        ["I. Question Tag", ["Question Tag - 2"]],
+        ["J. Preposition", ["Preposition - 1","Preposition - 2","Preposition - 3","Preposition - 4","Preposition - 5","Preposition - 6"]],
+        ["K. Article", ["Article - 1","Article - 2"]],
+        ["L. Noun", ["Noun - 1","Noun - 2","Noun - 4","Noun - 3"]],
+        ["M. Pronoun", ["Pronoun - 1","Pronoun - 2","Pronoun - 3","Pronoun - 4","Pronoun - 5 + Adjective - 1"]],
+        ["N. Adjective", ["Adjective - 2","Adjective - 3","Adjective - 4","Adjective - 5"]],
+        ["O. Adverb", ["Adverb - 1","Adverb - 2","Adverb - 3","Adverb - 4"]]
+      ];
+      const ENG_TOTAL_LESSONS = ENG_TOPICS.reduce((sum, t) => sum + t[1].length, 0);
+      let engCompleted = new Set();
+
+      function loadEnglish() {
+        try {
+          const saved = JSON.parse(localStorage.getItem(ENG_STORAGE_KEY) || '[]');
+          engCompleted = new Set(Array.isArray(saved) ? saved.filter(x => Number.isInteger(x) && x >= 0 && x < ENG_TOTAL_LESSONS) : []);
+        } catch (_) {
+          engCompleted = new Set();
+        }
+      }
+      function saveEnglish() {
+        try { localStorage.setItem(ENG_STORAGE_KEY, JSON.stringify([...engCompleted])); } catch (_) {}
+      }
+      function getEnglishSummary() {
+        const done = engCompleted.size;
+        const total = ENG_TOTAL_LESSONS;
+        const pct = Math.round((done / total) * 100);
+        return { done, total, remaining: total - done, pct };
+      }
+      function updateEnglishStatsOnly() {
+        const stats = getEnglishSummary();
+        document.getElementById('engTotal').textContent = stats.total;
+        document.getElementById('engCompleted').textContent = stats.done;
+        document.getElementById('engRemaining').textContent = stats.remaining;
+        document.getElementById('engPercentage').textContent = `${stats.pct}%`;
+        document.getElementById('engProgressFill').style.width = `${stats.pct}%`;
+        document.getElementById('engProgressText').textContent = `${stats.done} of ${stats.total} lessons completed`;
+        document.getElementById('engRemainingText').textContent = `${stats.remaining} to go`;
+        document.getElementById('engProgressbar').setAttribute('aria-valuenow', stats.done);
+      }
+      function renderEnglish() {
+        const root = document.getElementById('engLessonSections');
+        if (!root) return;
+        let index = 0;
+        root.innerHTML = ENG_TOPICS.map(([title, lessons]) => {
+          const start = index;
+          const items = lessons.map(name => {
+            const id = index++;
+            const checked = engCompleted.has(id) ? 'checked' : '';
+            return `<label class="eng-lesson">
+              <input type="checkbox" data-eng-id="${id}" ${checked} aria-label="Mark ${escapeHtml(name)} complete">
+              <span class="eng-box" aria-hidden="true"></span>
+              <span class="eng-lesson-name">${escapeHtml(name)}</span>
+            </label>`;
+          }).join('');
+          const done = lessons.filter((_, i) => engCompleted.has(start + i)).length;
+          return `<section class="eng-topic">
+            <div class="eng-topic-head"><h2>${escapeHtml(title)}</h2><span class="eng-topic-count">${done}/${lessons.length} completed</span></div>
+            <div class="eng-lessons">${items}</div>
+          </section>`;
+        }).join('');
+
+        root.querySelectorAll('input[type="checkbox"]').forEach(input => {
+          input.addEventListener('change', () => {
+            const id = Number(input.dataset.engId);
+            if (input.checked) engCompleted.add(id); else engCompleted.delete(id);
+            saveEnglish();
+            updateEnglishStatsOnly();
+            const section = input.closest('.eng-topic');
+            const checks = [...section.querySelectorAll('input[type="checkbox"]')];
+            const secDone = checks.filter(c => c.checked).length;
+            section.querySelector('.eng-topic-count').textContent = `${secDone}/${checks.length} completed`;
+            syncAllDashboards();
+          });
+        });
+
+        updateEnglishStatsOnly();
+      }
+
+      document.getElementById('engResetBtn').addEventListener('click', () => {
+        openConfirm({
+          title: 'Reset English Grammar Tracker?',
+          message: 'Reset all 79 English video lesson checkmarks? This cannot be undone.',
+          confirmText: 'Reset English',
+          onConfirm: () => {
+            engCompleted.clear();
+            saveEnglish();
+            renderEnglish();
+            syncAllDashboards();
+            showToast('English progress reset to 0%', 'info');
+          }
+        });
+      });
+
+      // =========================================================================
+      // MODULE 3: INDIAN & ODISHA GS TRACKER (Storage: 'indianOdishaGsTracker_v2')
+      // =========================================================================
+      const GS_LEGACY_STORAGE_KEY = 'indianOdishaGsTracker_v1';
+      const GS_STORAGE_KEY = 'indianOdishaGsTracker_v2';
+      const GS_THEME_KEY = 'indianOdishaGsTracker_theme';
+      const GS_STATUS_CYCLE = ['not-started', 'in-progress', 'completed'];
+
+      const GS_SECTIONS = [
+        {
+          id: "indian-gs",
+          title: "Indian General Studies",
+          icon: "🇮🇳",
+          accentBorder: "border-t-4 border-t-indigo-500",
+          badgeBg: "bg-indigo-100 text-indigo-800 dark:bg-indigo-950/80 dark:text-indigo-300",
+          subheadPill: "bg-indigo-50 dark:bg-indigo-950/70 text-indigo-700 dark:text-indigo-300 border-indigo-200/80 dark:border-indigo-800/70",
+          barGradient: "from-indigo-600 to-blue-500",
+          btnHover: "hover:bg-indigo-50 dark:hover:bg-indigo-950/60 text-indigo-700 dark:text-indigo-300 border-indigo-200 dark:border-indigo-800/70",
+          subheads: ["1. Indian History", "2. Geography", "3. Polity", "4. Economy", "5. General Science", "6. Indian Art & Culture"]
+        },
+        {
+          id: "odisha-gs",
+          title: "Odisha History & General Studies",
+          icon: "🏛️",
+          accentBorder: "border-t-4 border-t-teal-500",
+          badgeBg: "bg-teal-100 text-teal-800 dark:bg-teal-950/80 dark:text-teal-300",
+          subheadPill: "bg-teal-50 dark:bg-teal-950/70 text-teal-700 dark:text-teal-300 border-teal-200/80 dark:border-teal-800/70",
+          barGradient: "from-teal-500 to-cyan-500",
+          btnHover: "hover:bg-teal-50 dark:hover:bg-teal-950/60 text-teal-700 dark:text-teal-300 border-teal-200 dark:border-teal-800/70",
+          subheads: ["1. History", "2. Geography", "3. Economy", "4. Budget & Finance", "5. Political Overview", "6. Art & Culture"]
+        },
+        {
+          id: "current-affairs",
+          title: "Current Affairs",
+          icon: "🗓️",
+          accentBorder: "border-t-4 border-t-violet-500",
+          badgeBg: "bg-violet-100 text-violet-800 dark:bg-violet-950/80 dark:text-violet-300",
+          subheadPill: "bg-violet-50 dark:bg-violet-950/70 text-violet-700 dark:text-violet-300 border-violet-200/80 dark:border-violet-800/70",
+          barGradient: "from-violet-600 to-fuchsia-500",
+          btnHover: "hover:bg-violet-50 dark:hover:bg-violet-950/60 text-violet-700 dark:text-violet-300 border-violet-200 dark:border-violet-800/70",
+          subheads: []
+        }
+      ];
+
+      const GS_DEFAULT_TOPICS = [
+        { id: "ind-ancient", sectionId: "indian-gs", subhead: "1. Indian History", name: "Ancient History" },
+        { id: "ind-medieval", sectionId: "indian-gs", subhead: "1. Indian History", name: "Medieval History" },
+        { id: "ind-modern", sectionId: "indian-gs", subhead: "1. Indian History", name: "Modern History" },
+        { id: "world-geo", sectionId: "indian-gs", subhead: "2. Geography", name: "World Geography" },
+        { id: "ind-geo", sectionId: "indian-gs", subhead: "2. Geography", name: "Indian Geography" },
+        { id: "ind-polity", sectionId: "indian-gs", subhead: "3. Polity", name: "Polity" },
+        { id: "concept-economy", sectionId: "indian-gs", subhead: "4. Economy", name: "Concept of Economy" },
+        { id: "budget-finance", sectionId: "indian-gs", subhead: "4. Economy", name: "Budget & Finance" },
+        { id: "environment", sectionId: "indian-gs", subhead: "5. General Science", name: "Environment" },
+        { id: "physics", sectionId: "indian-gs", subhead: "5. General Science", name: "Physics" },
+        { id: "nutrition-disease", sectionId: "indian-gs", subhead: "5. General Science", name: "Nutrition & Disease" },
+        { id: "ind-art-culture", sectionId: "indian-gs", subhead: "6. Indian Art & Culture", name: "Indian Art & Culture" },
+        { id: "od-ancient", sectionId: "odisha-gs", subhead: "1. History", name: "Ancient History" },
+        { id: "od-medieval", sectionId: "odisha-gs", subhead: "1. History", name: "Medieval History" },
+        { id: "od-modern", sectionId: "odisha-gs", subhead: "1. History", name: "Modern History" },
+        { id: "od-geography", sectionId: "odisha-gs", subhead: "2. Geography", name: "Odisha Geography" },
+        { id: "od-economy", sectionId: "odisha-gs", subhead: "3. Economy", name: "Odisha Economy" },
+        { id: "od-budget", sectionId: "odisha-gs", subhead: "4. Budget & Finance", name: "Budget & Finance – Odisha" },
+        { id: "od-politics", sectionId: "odisha-gs", subhead: "5. Political Overview", name: "Political Overview" },
+        { id: "od-art-culture", sectionId: "odisha-gs", subhead: "6. Art & Culture", name: "Odisha Art & Culture" },
+        { id: "jan", sectionId: "current-affairs", subhead: "", name: "January" },
+        { id: "feb", sectionId: "current-affairs", subhead: "", name: "February" },
+        { id: "mar", sectionId: "current-affairs", subhead: "", name: "March" },
+        { id: "apr", sectionId: "current-affairs", subhead: "", name: "April" },
+        { id: "may", sectionId: "current-affairs", subhead: "", name: "May" },
+        { id: "jun", sectionId: "current-affairs", subhead: "", name: "June" },
+        { id: "jul", sectionId: "current-affairs", subhead: "", name: "July" },
+        { id: "aug", sectionId: "current-affairs", subhead: "", name: "August" },
+        { id: "sep", sectionId: "current-affairs", subhead: "", name: "September" },
+        { id: "oct", sectionId: "current-affairs", subhead: "", name: "October" },
+        { id: "nov", sectionId: "current-affairs", subhead: "", name: "November" },
+        { id: "dec", sectionId: "current-affairs", subhead: "", name: "December" }
+      ];
+
+      let gsState = { topics: [], activeFilter: 'all', searchQuery: '' };
+
+      function loadGs() {
+        let savedData = null;
+        try {
+          const raw = localStorage.getItem(GS_STORAGE_KEY);
+          if (raw) savedData = JSON.parse(raw);
+        } catch (_) {}
+
+        if (savedData && Array.isArray(savedData.topics) && savedData.topics.length > 0) {
+          gsState.topics = savedData.topics.map(t => ({
+            id: t.id,
+            sectionId: t.sectionId,
+            subhead: typeof t.subhead === 'string' ? t.subhead : '',
+            name: t.name,
+            status: GS_STATUS_CYCLE.includes(t.status) ? t.status : 'not-started',
+            note: typeof t.note === 'string' ? t.note : '',
+            custom: Boolean(t.custom)
+          }));
+          return;
+        }
+
+        let legacyCompleted = {};
+        try {
+          const legacyRaw = localStorage.getItem(GS_LEGACY_STORAGE_KEY);
+          if (legacyRaw) legacyCompleted = JSON.parse(legacyRaw) || {};
+        } catch (_) {}
+
+        gsState.topics = GS_DEFAULT_TOPICS.map(t => ({
+          ...t,
+          status: legacyCompleted[t.id] ? 'completed' : 'not-started',
+          note: '',
+          custom: false
+        }));
+      }
+
+      function saveGs() {
+        try { localStorage.setItem(GS_STORAGE_KEY, JSON.stringify({ topics: gsState.topics })); } catch (_) {}
+      }
+
+      function getGsSummary() {
+        const total = gsState.topics.length;
+        const done = gsState.topics.filter(t => t.status === 'completed').length;
+        const inProgress = gsState.topics.filter(t => t.status === 'in-progress').length;
+        const notStarted = total - done - inProgress;
+        const pct = total ? Math.round((done / total) * 100) : 0;
+        return { done, inProgress, notStarted, total, remaining: total - done, pct };
+      }
+
+      function initGsTheme() {
+        const savedTheme = localStorage.getItem(GS_THEME_KEY);
+        applyGsTheme(savedTheme === 'dark');
+      }
+
+      function applyGsTheme(isDark) {
+        const gsView = document.getElementById('view-gs');
+        gsView.classList.toggle('dark', isDark);
+        document.getElementById('gsThemeIcon').textContent = isDark ? '☀️' : '🌙';
+        document.getElementById('gsThemeLabel').textContent = isDark ? 'Light Mode' : 'Dark Mode';
+        try { localStorage.setItem(GS_THEME_KEY, isDark ? 'dark' : 'light'); } catch (_) {}
+      }
+
+      function buildGsCardHTML(topic) {
+        const isCompleted = topic.status === 'completed';
+        const isInProgress = topic.status === 'in-progress';
+
+        let cardClass = 'bg-slate-50/90 dark:bg-slate-800/50 border-slate-200/90 dark:border-slate-700/80 hover:border-slate-300 dark:hover:border-slate-600';
+        let badgeHTML = `<span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-slate-200/80 dark:bg-slate-700 text-slate-700 dark:text-slate-300"><span class="w-1.5 h-1.5 rounded-full bg-slate-500"></span>Not Started</span>`;
+        let checkIconHTML = `<span class="w-6 h-6 rounded-lg border-2 border-slate-300 dark:border-slate-600 flex items-center justify-center text-xs text-transparent shrink-0 transition">✓</span>`;
+
+        if (isInProgress) {
+          cardClass = 'bg-amber-50/85 dark:bg-amber-950/30 border-amber-300 dark:border-amber-700/80 shadow-xs';
+          badgeHTML = `<span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-amber-100 dark:bg-amber-900/80 text-amber-800 dark:text-amber-200 border border-amber-200 dark:border-amber-700"><span class="w-1.5 h-1.5 rounded-full bg-amber-500 animate-pulse"></span>In Progress</span>`;
+          checkIconHTML = `<span class="w-6 h-6 rounded-lg bg-amber-500 text-white flex items-center justify-center text-xs font-bold shrink-0 shadow-xs">⏳</span>`;
+        } else if (isCompleted) {
+          cardClass = 'bg-emerald-50/90 dark:bg-emerald-950/30 border-emerald-300 dark:border-emerald-700/80 shadow-xs';
+          badgeHTML = `<span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-emerald-100 dark:bg-emerald-900/80 text-emerald-800 dark:text-emerald-200 border border-emerald-200 dark:border-emerald-700"><span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span>Completed</span>`;
+          checkIconHTML = `<span class="w-6 h-6 rounded-lg bg-emerald-600 text-white flex items-center justify-center text-xs font-extrabold shrink-0 shadow-xs">✓</span>`;
+        }
+
+        const notePreviewHTML = topic.note
+          ? `<p class="mt-2 text-xs text-slate-600 dark:text-slate-300 bg-white/85 dark:bg-slate-900/60 px-2.5 py-1.5 rounded-lg border border-slate-200/70 dark:border-slate-700/60 line-clamp-2">📝 ${escapeHtml(topic.note)}</p>`
+          : '';
+
+        const deleteBtnHTML = topic.custom
+          ? `<button type="button" data-gs-action="delete" data-gs-id="${escapeHtml(topic.id)}" title="Delete custom topic"
+               class="p-1.5 rounded-lg text-slate-400 hover:text-rose-600 hover:bg-rose-50 dark:hover:bg-rose-950/60 transition cursor-pointer">
+               <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16"/></svg>
+             </button>`
+          : '';
+
+        return `
+          <div data-gs-card-id="${escapeHtml(topic.id)}" role="button" tabindex="0"
+            class="gs-topic-card group relative flex flex-col justify-between p-4 rounded-xl border transition-all duration-150 hover:-translate-y-0.5 hover:shadow-md cursor-pointer select-none ${cardClass}">
+            <div>
+              <div class="flex items-start justify-between gap-2.5">
+                <div class="flex items-start gap-2.5 min-w-0">
+                  ${checkIconHTML}
+                  <span class="font-semibold text-sm sm:text-[15px] leading-snug ${isCompleted ? 'text-emerald-950 dark:text-emerald-100' : 'text-slate-800 dark:text-slate-100'}">
+                    ${escapeHtml(topic.name)}
+                  </span>
+                </div>
+                <div class="flex items-center gap-0.5 shrink-0" onclick="event.stopPropagation()">
+                  <button type="button" data-gs-action="note" data-gs-id="${escapeHtml(topic.id)}" title="${topic.note ? 'Edit revision note' : 'Add revision note'}"
+                    class="p-1.5 rounded-lg ${topic.note ? 'text-indigo-600 dark:text-indigo-400 bg-indigo-50 dark:bg-indigo-950/60' : 'text-slate-400 hover:text-indigo-600 hover:bg-slate-200/70 dark:hover:bg-slate-700'} transition cursor-pointer">
+                    <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z"/></svg>
+                  </button>
+                  ${deleteBtnHTML}
+                </div>
+              </div>
+              ${notePreviewHTML}
+            </div>
+            <div class="flex items-center justify-between gap-2 mt-3.5 pt-2.5 border-t border-slate-200/60 dark:border-slate-700/50">
+              ${badgeHTML}
+              <div class="flex items-center gap-1" onclick="event.stopPropagation()" title="Quick set status">
+                <button type="button" data-gs-quick-status="not-started" data-gs-id="${escapeHtml(topic.id)}" class="w-5 h-5 rounded-md flex items-center justify-center text-[10px] font-bold transition cursor-pointer ${topic.status === 'not-started' ? 'bg-slate-600 text-white' : 'bg-slate-200/70 dark:bg-slate-700 text-slate-500 hover:bg-slate-300'}">○</button>
+                <button type="button" data-gs-quick-status="in-progress" data-gs-id="${escapeHtml(topic.id)}" class="w-5 h-5 rounded-md flex items-center justify-center text-[10px] font-bold transition cursor-pointer ${topic.status === 'in-progress' ? 'bg-amber-500 text-white' : 'bg-amber-100/80 dark:bg-amber-950/60 text-amber-700 dark:text-amber-300 hover:bg-amber-200'}">⏳</button>
+                <button type="button" data-gs-quick-status="completed" data-gs-id="${escapeHtml(topic.id)}" class="w-5 h-5 rounded-md flex items-center justify-center text-[10px] font-bold transition cursor-pointer ${topic.status === 'completed' ? 'bg-emerald-600 text-white' : 'bg-emerald-100/80 dark:bg-emerald-950/60 text-emerald-700 dark:text-emerald-300 hover:bg-emerald-200'}">✓</button>
+              </div>
+            </div>
+          </div>
+        `;
+      }
+
+      function renderGs() {
+        const stats = getGsSummary();
+        const completedWidth = stats.total ? (stats.done / stats.total) * 100 : 0;
+        const inProgressWidth = stats.total ? (stats.inProgress / stats.total) * 100 : 0;
+
+        document.getElementById('gsSummaryFraction').textContent = `${stats.done} of ${stats.total} topics completed`;
+        document.getElementById('gsOverallPercent').textContent = `${stats.pct}%`;
+        document.getElementById('gsBarCompleted').style.width = `${completedWidth}%`;
+        document.getElementById('gsBarInProgress').style.width = `${inProgressWidth}%`;
+
+        document.getElementById('gsStatCompleted').textContent = stats.done;
+        document.getElementById('gsStatInProgress').textContent = stats.inProgress;
+        document.getElementById('gsStatNotStarted').textContent = stats.notStarted;
+        document.getElementById('gsStatTotal').textContent = stats.total;
+
+        document.getElementById('gsCountTabAll').textContent = stats.total;
+        document.getElementById('gsCountTabNotStarted').textContent = stats.notStarted;
+        document.getElementById('gsCountTabInProgress').textContent = stats.inProgress;
+        document.getElementById('gsCountTabCompleted').textContent = stats.done;
+
+        const badgeEl = document.getElementById('gsMotivationBadge');
+        const subtextEl = document.getElementById('gsMotivationSubtext');
+        if (stats.total > 0 && stats.done === stats.total) {
+          badgeEl.textContent = '🏆 100% Syllabus Mastered!';
+          subtextEl.textContent = 'Outstanding consistency! All Indian GS, Odisha GS & Current Affairs topics are completed.';
+        } else if (stats.pct >= 75) {
+          badgeEl.textContent = '🔥 Final Stretch!';
+          subtextEl.textContent = 'Over three-quarters complete! Wrap up your remaining topics and revise your notes.';
+        } else if (stats.pct >= 45) {
+          badgeEl.textContent = '⚡ Halfway Milestone Passed!';
+          subtextEl.textContent = 'Great momentum across Indian & Odisha GS. Keep pushing forward!';
+        } else if (stats.done > 0 || stats.inProgress > 0) {
+          badgeEl.textContent = '📈 Steady Progress';
+          subtextEl.textContent = "You're underway! Convert your In Progress topics into Completed.";
+        } else {
+          badgeEl.textContent = '🚀 Ready to Begin';
+          subtextEl.textContent = 'Click any topic card once to mark it In Progress, or twice to mark it Completed.';
+        }
+
+        // Filter Tab UI
+        document.querySelectorAll('.gs-filter-tab').forEach(btn => {
+          const isActive = btn.dataset.filter === gsState.activeFilter;
+          if (isActive) {
+            btn.className = 'gs-filter-tab px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold transition cursor-pointer bg-slate-900 text-white dark:bg-indigo-600 dark:text-white shadow-sm ring-2 ring-indigo-500/30';
+          } else {
+            const styles = {
+              'all': 'bg-slate-100 text-slate-700 hover:bg-slate-200 dark:bg-slate-800 dark:text-slate-300',
+              'not-started': 'bg-slate-100 text-slate-700 hover:bg-slate-200 dark:bg-slate-800 dark:text-slate-300',
+              'in-progress': 'bg-amber-50 text-amber-800 hover:bg-amber-100 dark:bg-amber-950/50 dark:text-amber-300',
+              'completed': 'bg-emerald-50 text-emerald-800 hover:bg-emerald-100 dark:bg-emerald-950/50 dark:text-emerald-300'
+            };
+            btn.className = `gs-filter-tab px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold transition cursor-pointer ${styles[btn.dataset.filter]}`;
+          }
+        });
+
+        // Render Sections
+        const query = gsState.searchQuery.trim().toLowerCase();
+        let totalVisible = 0;
+        const container = document.getElementById('gsSectionsContainer');
+
+        container.innerHTML = GS_SECTIONS.map(section => {
+          const allSecTopics = gsState.topics.filter(t => t.sectionId === section.id);
+          const secCompleted = allSecTopics.filter(t => t.status === 'completed').length;
+          const secInProgress = allSecTopics.filter(t => t.status === 'in-progress').length;
+          const secTotal = allSecTopics.length;
+          const secPercent = secTotal ? Math.round((secCompleted / secTotal) * 100) : 0;
+          const isAllSectionDone = secTotal > 0 && secCompleted === secTotal;
+
+          const visibleTopics = allSecTopics.filter(t => {
+            const matchesStatus = gsState.activeFilter === 'all' || t.status === gsState.activeFilter;
+            const matchesSearch = !query ||
+              t.name.toLowerCase().includes(query) ||
+              (t.subhead && t.subhead.toLowerCase().includes(query)) ||
+              (t.note && t.note.toLowerCase().includes(query));
+            return matchesStatus && matchesSearch;
+          });
+
+          totalVisible += visibleTopics.length;
+          if (visibleTopics.length === 0) return '';
+
+          let bodyContentHTML = '';
+          if (section.subheads && section.subheads.length > 0) {
+            const orderedGroups = [...section.subheads];
+            visibleTopics.forEach(t => { if (t.subhead && !orderedGroups.includes(t.subhead)) orderedGroups.push(t.subhead); });
+            const groupsHTML = orderedGroups.map(sub => {
+              const groupTopics = visibleTopics.filter(t => t.subhead === sub);
+              if (groupTopics.length === 0) return '';
+              const groupDone = groupTopics.filter(t => t.status === 'completed').length;
+              return `
+                <div class="mt-5 first:mt-0">
+                  <div class="flex items-center justify-between gap-2 mb-3">
+                    <span class="inline-flex items-center gap-2 px-3 py-1 rounded-lg text-xs sm:text-[13px] font-bold border ${section.subheadPill}">
+                      ${escapeHtml(sub)}
+                    </span>
+                    <span class="text-[11px] font-semibold text-slate-400 dark:text-slate-500">${groupDone}/${groupTopics.length} done</span>
+                  </div>
+                  <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3.5">
+                    ${groupTopics.map(buildGsCardHTML).join('')}
+                  </div>
+                </div>
+              `;
+            }).join('');
+            const ungrouped = visibleTopics.filter(t => !t.subhead);
+            bodyContentHTML = groupsHTML + (ungrouped.length ? `<div class="mt-5 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3.5">${ungrouped.map(buildGsCardHTML).join('')}</div>` : '');
+          } else {
+            bodyContentHTML = `<div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3.5">${visibleTopics.map(buildGsCardHTML).join('')}</div>`;
+          }
+
+          return `
+            <section class="bg-white dark:bg-slate-900/90 border border-slate-200/80 dark:border-slate-800 ${section.accentBorder} rounded-2xl p-5 sm:p-6 shadow-soft">
+              <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-4">
+                <div class="flex flex-wrap items-center gap-2.5">
+                  <span class="text-xl">${section.icon}</span>
+                  <h2 class="text-lg sm:text-xl font-bold text-slate-900 dark:text-white">${escapeHtml(section.title)}</h2>
+                  <span class="px-2.5 py-0.5 rounded-full text-xs font-bold ${section.badgeBg}">
+                    ${secCompleted}/${secTotal} Completed${secInProgress > 0 ? ` • ${secInProgress} In Progress` : ''}
+                  </span>
+                </div>
+                <div class="flex items-center gap-2 self-start sm:self-center">
+                  <span class="text-xs font-extrabold text-slate-600 dark:text-slate-300 tabular-nums">${secPercent}%</span>
+                  <button type="button" data-gs-complete-section="${section.id}"
+                    class="px-3 py-1.5 rounded-xl text-xs font-semibold border transition cursor-pointer ${isAllSectionDone ? 'bg-emerald-50 dark:bg-emerald-950/50 text-emerald-700 dark:text-emerald-300 border-emerald-200 dark:border-emerald-800' : section.btnHover}">
+                    ${isAllSectionDone ? '✓ Section Completed' : 'Complete Section'}
+                  </button>
+                </div>
+              </div>
+              <div class="w-full h-2 bg-slate-100 dark:bg-slate-800 rounded-full overflow-hidden mb-5">
+                <div class="h-full bg-gradient-to-r ${section.barGradient} rounded-full transition-all duration-300" style="width: ${secPercent}%"></div>
+              </div>
+              ${bodyContentHTML}
+            </section>
+          `;
+        }).join('');
+
+        const emptyEl = document.getElementById('gsEmptyState');
+        container.classList.toggle('hidden', totalVisible === 0);
+        emptyEl.classList.toggle('hidden', totalVisible > 0);
+      }
+
+      // GS Event Listeners
+      document.getElementById('gsSectionsContainer').addEventListener('click', (e) => {
+        const secBtn = e.target.closest('[data-gs-complete-section]');
+        if (secBtn) {
+          const secId = secBtn.dataset.gsCompleteSection;
+          const secTopics = gsState.topics.filter(t => t.sectionId === secId);
+          const allDone = secTopics.every(t => t.status === 'completed');
+          secTopics.forEach(t => (t.status = allDone ? 'not-started' : 'completed'));
+          saveGs();
+          renderGs();
+          syncAllDashboards();
+          showToast(allDone ? 'GS section reset' : 'GS section marked Completed! 🎉', allDone ? 'info' : 'success');
+          return;
+        }
+
+        const quickBtn = e.target.closest('[data-gs-quick-status]');
+        if (quickBtn) {
+          const topic = gsState.topics.find(t => t.id === quickBtn.dataset.gsId);
+          if (topic) {
+            topic.status = quickBtn.dataset.gsQuickStatus;
+            saveGs();
+            renderGs();
+            syncAllDashboards();
+          }
+          return;
+        }
+
+        const actionBtn = e.target.closest('[data-gs-action]');
+        if (actionBtn) {
+          const id = actionBtn.dataset.gsId;
+          const action = actionBtn.dataset.gsAction;
+          if (action === 'note') {
+            openGsNoteModal(id);
+          } else if (action === 'delete') {
+            const topic = gsState.topics.find(t => t.id === id);
+            if (!topic) return;
+            openConfirm({
+              title: 'Delete Custom GS Topic?',
+              message: `Remove "${topic.name}" from your GS tracker?`,
+              confirmText: 'Delete',
+              icon: '🗑️',
+              onConfirm: () => {
+                gsState.topics = gsState.topics.filter(t => t.id !== id);
+                saveGs();
+                renderGs();
+                syncAllDashboards();
+                showToast('Custom GS topic deleted', 'danger');
+              }
+            });
+          }
+          return;
+        }
+
+        const card = e.target.closest('.gs-topic-card');
+        if (card) {
+          const topic = gsState.topics.find(t => t.id === card.dataset.gsCardId);
+          if (!topic) return;
+          const nextIdx = (GS_STATUS_CYCLE.indexOf(topic.status) + 1) % GS_STATUS_CYCLE.length;
+          topic.status = GS_STATUS_CYCLE[nextIdx];
+          saveGs();
+          renderGs();
+          syncAllDashboards();
+        }
+      });
+
+      document.getElementById('gsFilterTabs').addEventListener('click', (e) => {
+        const tab = e.target.closest('.gs-filter-tab');
+        if (!tab) return;
+        gsState.activeFilter = tab.dataset.filter;
+        renderGs();
+      });
+
+      const gsSearchInput = document.getElementById('gsSearchInput');
+      const gsClearSearchBtn = document.getElementById('gsClearSearchBtn');
+      gsSearchInput.addEventListener('input', (e) => {
+        gsState.searchQuery = e.target.value;
+        gsClearSearchBtn.classList.toggle('hidden', !gsState.searchQuery);
+        renderGs();
+      });
+      gsClearSearchBtn.addEventListener('click', () => {
+        gsState.searchQuery = '';
+        gsSearchInput.value = '';
+        gsClearSearchBtn.classList.add('hidden');
+        renderGs();
+      });
+      document.getElementById('gsResetFiltersBtn').addEventListener('click', () => {
+        gsState.activeFilter = 'all';
+        gsState.searchQuery = '';
+        gsSearchInput.value = '';
+        gsClearSearchBtn.classList.add('hidden');
+        renderGs();
+      });
+
+      document.getElementById('gsMarkAllDoneBtn').addEventListener('click', () => {
+        gsState.topics.forEach(t => (t.status = 'completed'));
+        saveGs();
+        renderGs();
+        syncAllDashboards();
+        showToast('All GS topics marked Completed! 🏆', 'success');
+      });
+
+      document.getElementById('gsResetProgressBtn').addEventListener('click', () => {
+        openConfirm({
+          title: 'Reset All GS Progress?',
+          message: 'This will reset all GS topics back to Not Started.',
+          confirmText: 'Reset GS',
+          icon: '↺',
+          onConfirm: () => {
+            gsState.topics.forEach(t => (t.status = 'not-started'));
+            saveGs();
+            renderGs();
+            syncAllDashboards();
+            showToast('GS progress reset to 0%', 'info');
+          }
+        });
+      });
+
+      document.getElementById('gsThemeToggleBtn').addEventListener('click', () => {
+        const isDark = document.getElementById('view-gs').classList.contains('dark');
+        applyGsTheme(!isDark);
+      });
+
+      // GS Add Topic Modal
+      const gsAddTopicModal = document.getElementById('gsAddTopicModal');
+      const gsNewTopicSection = document.getElementById('gsNewTopicSection');
+      const gsNewTopicSubheadWrapper = document.getElementById('gsNewTopicSubheadWrapper');
+      const gsNewTopicSubhead = document.getElementById('gsNewTopicSubhead');
+
+      function populateGsSubheadOptions(sectionId) {
+        const sec = GS_SECTIONS.find(s => s.id === sectionId);
+        if (!sec || !sec.subheads || sec.subheads.length === 0) {
+          gsNewTopicSubheadWrapper.classList.add('hidden');
+          gsNewTopicSubhead.innerHTML = '';
+          return;
+        }
+        gsNewTopicSubheadWrapper.classList.remove('hidden');
+        gsNewTopicSubhead.innerHTML = sec.subheads.map(sh => `<option value="${escapeHtml(sh)}">${escapeHtml(sh)}</option>`).join('');
+      }
+      gsNewTopicSection.addEventListener('change', (e) => populateGsSubheadOptions(e.target.value));
+
+      document.getElementById('gsOpenAddTopicBtn').addEventListener('click', () => {
+        document.getElementById('gsAddTopicForm').reset();
+        populateGsSubheadOptions(gsNewTopicSection.value);
+        gsAddTopicModal.classList.remove('hidden');
+        gsAddTopicModal.classList.add('flex');
+      });
+      function closeGsAddModal() {
+        gsAddTopicModal.classList.add('hidden');
+        gsAddTopicModal.classList.remove('flex');
+      }
+      document.getElementById('gsCloseAddModalBtn').addEventListener('click', closeGsAddModal);
+      document.getElementById('gsCancelAddModalBtn').addEventListener('click', closeGsAddModal);
+      document.getElementById('gsAddTopicForm').addEventListener('submit', (e) => {
+        e.preventDefault();
+        const sectionId = gsNewTopicSection.value;
+        const sec = GS_SECTIONS.find(s => s.id === sectionId);
+        const subhead = sec && sec.subheads && sec.subheads.length > 0 ? gsNewTopicSubhead.value : '';
+        const name = document.getElementById('gsNewTopicTitle').value.trim();
+        const note = document.getElementById('gsNewTopicNote').value.trim();
+        if (!name) return;
+        gsState.topics.push({
+          id: 'custom-' + Date.now() + '-' + Math.random().toString(36).slice(2, 6),
+          sectionId,
+          subhead,
+          name,
+          status: 'not-started',
+          note,
+          custom: true
+        });
+        saveGs();
+        closeGsAddModal();
+        renderGs();
+        syncAllDashboards();
+        showToast(`Added "${name}" to GS`, 'success');
+      });
+
+      // GS Note Modal
+      const gsNoteModal = document.getElementById('gsNoteModal');
+      let gsActiveNoteTopicId = null;
+      let gsActiveModalStatus = 'not-started';
+
+      function updateGsModalStatusButtons() {
+        document.querySelectorAll('.gs-modal-status-btn').forEach(btn => {
+          const st = btn.dataset.modalStatus;
+          const active = st === gsActiveModalStatus;
+          const styles = {
+            'not-started': active ? 'bg-slate-800 text-white border-slate-800' : 'bg-slate-50 text-slate-600 border-slate-200',
+            'in-progress': active ? 'bg-amber-500 text-white border-amber-500' : 'bg-amber-50 text-amber-800 border-amber-200',
+            'completed': active ? 'bg-emerald-600 text-white border-emerald-600' : 'bg-emerald-50 text-emerald-800 border-emerald-200'
+          };
+          btn.className = `gs-modal-status-btn py-2 px-2 rounded-xl text-xs font-bold border transition cursor-pointer ${styles[st]}`;
+        });
+      }
+
+      function openGsNoteModal(topicId) {
+        const topic = gsState.topics.find(t => t.id === topicId);
+        if (!topic) return;
+        gsActiveNoteTopicId = topicId;
+        gsActiveModalStatus = topic.status;
+        document.getElementById('gsNoteModalTopicTitle').textContent = topic.name;
+        document.getElementById('gsNoteTextarea').value = topic.note || '';
+        updateGsModalStatusButtons();
+        gsNoteModal.classList.remove('hidden');
+        gsNoteModal.classList.add('flex');
+      }
+      function closeGsNoteModal() {
+        gsNoteModal.classList.add('hidden');
+        gsNoteModal.classList.remove('flex');
+        gsActiveNoteTopicId = null;
+      }
+      document.getElementById('gsNoteModalStatusGroup').addEventListener('click', (e) => {
+        const btn = e.target.closest('.gs-modal-status-btn');
+        if (!btn) return;
+        gsActiveModalStatus = btn.dataset.modalStatus;
+        updateGsModalStatusButtons();
+      });
+      document.getElementById('gsCloseNoteModalBtn').addEventListener('click', closeGsNoteModal);
+      document.getElementById('gsCancelNoteModalBtn').addEventListener('click', closeGsNoteModal);
+      document.getElementById('gsNoteForm').addEventListener('submit', (e) => {
+        e.preventDefault();
+        const topic = gsState.topics.find(t => t.id === gsActiveNoteTopicId);
+        if (!topic) return;
+        topic.status = gsActiveModalStatus;
+        topic.note = document.getElementById('gsNoteTextarea').value.trim();
+        saveGs();
+        closeGsNoteModal();
+        renderGs();
+        syncAllDashboards();
+        showToast('GS topic updated', 'success');
+      });
+
+      // GS Export / Import
+      document.getElementById('gsExportBtn').addEventListener('click', () => {
+        const blob = new Blob([JSON.stringify({ version: 2, tracker: 'indianOdishaGsTracker', exportedAt: new Date().toISOString(), topics: gsState.topics }, null, 2)], { type: 'application/json' });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = `indian-odisha-gs-backup-${new Date().toISOString().slice(0, 10)}.json`;
+        document.body.appendChild(a);
+        a.click();
+        a.remove();
+        URL.revokeObjectURL(url);
+        showToast('GS progress exported', 'success');
+      });
+      const gsImportInput = document.getElementById('gsImportFileInput');
+      document.getElementById('gsImportBtn').addEventListener('click', () => gsImportInput.click());
+      gsImportInput.addEventListener('change', (e) => {
+        const file = e.target.files && e.target.files[0];
+        if (!file) return;
+        const reader = new FileReader();
+        reader.onload = () => {
+          try {
+            const parsed = JSON.parse(String(reader.result));
+            if (!parsed || !Array.isArray(parsed.topics)) throw new Error('Invalid');
+            gsState.topics = parsed.topics.map(t => ({
+              id: String(t.id),
+              sectionId: GS_SECTIONS.some(s => s.id === t.sectionId) ? t.sectionId : 'indian-gs',
+              subhead: typeof t.subhead === 'string' ? t.subhead : '',
+              name: String(t.name),
+              status: GS_STATUS_CYCLE.includes(t.status) ? t.status : 'not-started',
+              note: typeof t.note === 'string' ? t.note : '',
+              custom: Boolean(t.custom)
+            }));
+            saveGs();
+            renderGs();
+            syncAllDashboards();
+            showToast('GS backup imported!', 'success');
+          } catch (_) {
+            showToast('Invalid GS JSON file', 'danger');
+          }
+          gsImportInput.value = '';
+        };
+        reader.readAsText(file);
+      });
+
+      // =========================================================================
+      // REUSABLE SYSTEMATIC SYLLABUS ENGINE (Used by Math, Reasoning & Computer)
+      // =========================================================================
+      function createSystematicTracker({ storageKey, modules, containerId, searchInputId, filterSelectId, progressLabelId, progressPercentId, progressBarFillId, resetBtnId, notePromptLabel, trackerLabel }) {
+        let state = { completed: {}, notes: {} };
+
+        function load() {
+          try {
+            const parsed = JSON.parse(localStorage.getItem(storageKey));
+            state = parsed && typeof parsed === 'object'
+              ? { completed: parsed.completed || {}, notes: parsed.notes || {} }
+              : { completed: {}, notes: {} };
+          } catch (_) {
+            state = { completed: {}, notes: {} };
+          }
+        }
+
+        function save() {
+          try { localStorage.setItem(storageKey, JSON.stringify(state)); } catch (_) {}
+        }
+
+        function getSummary() {
+          const allTopics = modules.flatMap(m => m.topics);
+          const total = allTopics.length;
+          const done = allTopics.filter(t => !!state.completed[t.id]).length;
+          const pct = total === 0 ? 0 : Math.round((done / total) * 100);
+          return { done, total, remaining: total - done, pct };
+        }
+
+        function updateProgressUI() {
+          const stats = getSummary();
+          document.getElementById(progressLabelId).textContent = `Overall Completion: ${stats.done} / ${stats.total} Topics`;
+          document.getElementById(progressPercentId).textContent = `${stats.pct}%`;
+          document.getElementById(progressBarFillId).style.width = `${stats.pct}%`;
+
+          modules.forEach(mod => {
+            const modDone = mod.topics.filter(t => !!state.completed[t.id]).length;
+            const badgeEl = document.getElementById(`${storageKey}-count-${mod.id}`);
+            if (badgeEl) badgeEl.textContent = `${modDone} / ${mod.topics.length} Done`;
+          });
+        }
+
+        function render() {
+          const container = document.getElementById(containerId);
+          const query = document.getElementById(searchInputId).value.toLowerCase().trim();
+          const filter = document.getElementById(filterSelectId).value;
+          container.innerHTML = '';
+
+          modules.forEach(mod => {
+            const filteredTopics = mod.topics.filter(topic => {
+              const isDone = !!state.completed[topic.id];
+              if (filter === 'completed' && !isDone) return false;
+              if (filter === 'pending' && isDone) return false;
+              if (query) {
+                return `${topic.name} ${topic.subtopics}`.toLowerCase().includes(query);
+              }
+              return true;
+            });
+
+            if (filteredTopics.length === 0) return;
+            const modDone = mod.topics.filter(t => !!state.completed[t.id]).length;
+
+            const card = document.createElement('section');
+            card.className = 'sys-module-card';
+            card.innerHTML = `
+              <div class="sys-module-header">
+                <div class="sys-module-title-group">
+                  <span class="sys-badge" style="background:${mod.color}"></span>
+                  <h2 class="sys-module-title">${escapeHtml(mod.title)}</h2>
+                </div>
+                <span class="sys-module-count" id="${storageKey}-count-${mod.id}">${modDone} / ${mod.topics.length} Done</span>
+              </div>
+              <ul class="sys-topic-list">
+                ${filteredTopics.map(topic => {
+                  const isDone = !!state.completed[topic.id];
+                  const savedNote = state.notes[topic.id] || '';
+                  const hasNote = savedNote.trim().length > 0;
+                  const chkId = `${storageKey}-chk-${topic.id}`;
+                  return `
+                    <li class="sys-topic-item ${isDone ? 'completed' : ''}">
+                      <div class="sys-topic-row">
+                        <div class="sys-topic-left">
+                          <input type="checkbox" id="${chkId}" data-sys-chk="${topic.id}" ${isDone ? 'checked' : ''} />
+                          <div class="sys-topic-info">
+                            <label class="sys-topic-name" for="${chkId}">${escapeHtml(topic.name)}</label>
+                            <div class="sys-topic-subtopics">${escapeHtml(topic.subtopics)}</div>
+                            <button type="button" class="sys-notes-toggle" data-sys-note-toggle="${topic.id}">
+                              ${hasNote ? 'Edit Study Notes' : `+ Add ${escapeHtml(notePromptLabel)}`}
+                            </button>
+                            <div class="sys-topic-note-box ${hasNote ? 'open' : ''}" id="${storageKey}-note-box-${topic.id}">
+                              <textarea data-sys-note-input="${topic.id}" placeholder="Write key ${escapeHtml(notePromptLabel.toLowerCase())} or weak areas for ${escapeHtml(topic.name)}...">${escapeHtml(savedNote)}</textarea>
+                            </div>
+                          </div>
+                        </div>
+                        <span class="sys-topic-order">${escapeHtml(topic.step)}</span>
+                      </div>
+                    </li>
+                  `;
+                }).join('')}
+              </ul>
+            `;
+            container.appendChild(card);
+          });
+
+          updateProgressUI();
+        }
+
+        // Event bindings for this systematic tracker
+        const containerEl = document.getElementById(containerId);
+        containerEl.addEventListener('change', (e) => {
+          const chk = e.target.closest('[data-sys-chk]');
+          if (!chk) return;
+          const id = chk.dataset.sysChk;
+          state.completed[id] = chk.checked;
+          save();
+          render();
+          syncAllDashboards();
+        });
+
+        containerEl.addEventListener('click', (e) => {
+          const toggleBtn = e.target.closest('[data-sys-note-toggle]');
+          if (!toggleBtn) return;
+          const box = document.getElementById(`${storageKey}-note-box-${toggleBtn.dataset.sysNoteToggle}`);
+          if (box) box.classList.toggle('open');
+        });
+
+        containerEl.addEventListener('input', (e) => {
+          const textarea = e.target.closest('[data-sys-note-input]');
+          if (!textarea) return;
+          state.notes[textarea.dataset.sysNoteInput] = textarea.value;
+          save();
+        });
+
+        document.getElementById(searchInputId).addEventListener('input', render);
+        document.getElementById(filterSelectId).addEventListener('change', render);
+        document.getElementById(resetBtnId).addEventListener('click', () => {
+          openConfirm({
+            title: `Reset ${trackerLabel} Tracker?`,
+            message: `Reset all completion checkboxes and saved notes for ${trackerLabel}?`,
+            confirmText: `Reset ${trackerLabel}`,
+            onConfirm: () => {
+              state = { completed: {}, notes: {} };
+              save();
+              render();
+              syncAllDashboards();
+              showToast(`${trackerLabel} progress reset to 0%`, 'info');
+            }
+          });
+        });
+
+        return {
+          load,
+          render,
+          getSummary,
+          exportData: () => structuredClone(state),
+          importData: (newData) => {
+            state = newData && typeof newData === 'object'
+              ? { completed: newData.completed || {}, notes: newData.notes || {} }
+              : { completed: {}, notes: {} };
+            save();
+            render();
+          },
+          reset: () => {
+            state = { completed: {}, notes: {} };
+            save();
+            render();
+          }
+        };
+      }
+
+      // =========================================================================
+      // MODULE 4: MATHEMATICS DATA (Storage: 'quant_aptitude_tracker_v1')
+      // =========================================================================
+      const mathTracker = createSystematicTracker({
+        storageKey: 'quant_aptitude_tracker_v1',
+        trackerLabel: 'Mathematics',
+        notePromptLabel: 'Formula / Study Notes',
+        containerId: 'mathSyllabusContainer',
+        searchInputId: 'mathSearchInput',
+        filterSelectId: 'mathFilterSelect',
+        progressLabelId: 'mathProgressLabel',
+        progressPercentId: 'mathProgressPercent',
+        progressBarFillId: 'mathProgressBarFill',
+        resetBtnId: 'mathResetBtn',
+        modules: [
+          {
+            id: "module-1",
+            title: "Module 1: Number System & Foundations",
+            color: "#7c3aed",
+            topics: [
+              { id: "num-sys", step: "Step 01", name: "Number System", subtopics: "Classification of numbers, divisibility rules, unit digit, remainders, factors & multiples" },
+              { id: "lcm-hcf", step: "Step 02", name: "LCM & HCF", subtopics: "Prime factorization, division method, fractions LCM/HCF, remainder-based word problems" }
+            ]
+          },
+          {
+            id: "module-2",
+            title: "Module 2: Core Arithmetic",
+            color: "#0284c7",
+            topics: [
+              { id: "percentage", step: "Step 03", name: "Percentage", subtopics: "Fraction-to-percentage conversion, successive percentage change, population & election problems" },
+              { id: "ratio", step: "Step 04", name: "Ratio & Proportion", subtopics: "Compound ratios, proportions, coin distribution, income-expenditure & age problems" },
+              { id: "mixture", step: "Step 05", name: "Mixture & Alligation", subtopics: "Rule of alligation, weighted average mixing, repeated dilution & replacement" },
+              { id: "profit-loss", step: "Step 06", name: "Profit & Loss, Partnership", subtopics: "Cost price, selling price, marked price, successive discounts, dishonest dealer, simple & compound partnership" },
+              { id: "si-ci", step: "Step 07", name: "Simple Interest & Compound Interest (SI & CI)", subtopics: "Effective rate methods, difference between CI & SI, half-yearly/quarterly compounding, installments" },
+              { id: "average", step: "Step 08", name: "Average", subtopics: "Weighted average, deviation method, inclusion/exclusion of members, consecutive number averages" },
+              { id: "time-work", step: "Step 09", name: "Time & Work", subtopics: "LCM efficiency method, alternate days work, man-days-hours (MDH) chain rule, work & wages" },
+              { id: "pipe-cistern", step: "Step 10", name: "Pipe & Cistern", subtopics: "Inlet & outlet pipes, negative efficiency, alternate opening of taps, leak-based problems" },
+              { id: "tsd", step: "Step 11", name: "Speed, Time & Distance", subtopics: "Average speed, relative speed, trains crossing poles/platforms, circular tracks & races" },
+              { id: "boat-stream", step: "Step 12", name: "Boat & Stream", subtopics: "Upstream & downstream speed, speed in still water, stream velocity, round-trip time equations" }
+            ]
+          },
+          {
+            id: "module-3",
+            title: "Module 3: Advanced Mathematics",
+            color: "#059669",
+            topics: [
+              { id: "algebra", step: "Step 13", name: "Advance Algebra", subtopics: "Algebraic identities, linear & quadratic equations, polynomials, maxima-minima & surds/indices" },
+              { id: "ap-gp", step: "Step 14", name: "Arithmetic Progression & Geometric Progression (AP & GP)", subtopics: "nth term, sum of n terms, arithmetic & geometric means, infinite GP series" },
+              { id: "geometry", step: "Step 15", name: "Geometry", subtopics: "Lines & angles, triangles (congruency, similarity, centers), circles, tangents & polygons" },
+              { id: "mensuration", step: "Step 16", name: "Mensuration (2D & 3D)", subtopics: "2D: Triangles, quadrilaterals, circles; 3D: Cube, cuboid, cylinder, cone, sphere, prism & pyramid" }
+            ]
+          },
+          {
+            id: "module-4",
+            title: "Module 4: Data Interpretation, Probability & Statistics",
+            color: "#d97706",
+            topics: [
+              { id: "di", step: "Step 17", name: "Data Interpretation (DI)", subtopics: "Tables, bar graphs, line charts, pie charts, caselets & missing DI" },
+              { id: "probability", step: "Step 18", name: "Probability", subtopics: "Sample space, coins, dice, playing cards, balls/urn problems, conditional & independent events" },
+              { id: "statistics", step: "Step 19", name: "Statistics", subtopics: "Mean, median, mode (grouped & ungrouped data), range, variance & standard deviation" }
+            ]
+          }
+        ]
+      });
+
+      // =========================================================================
+      // MODULE 5: REASONING DATA (Storage: 'reasoning_syllabus_tracker_v1')
+      // =========================================================================
+      const reasonTracker = createSystematicTracker({
+        storageKey: 'reasoning_syllabus_tracker_v1',
+        trackerLabel: 'Reasoning',
+        notePromptLabel: 'Trick / Study Notes',
+        containerId: 'reasonSyllabusContainer',
+        searchInputId: 'reasonSearchInput',
+        filterSelectId: 'reasonFilterSelect',
+        progressLabelId: 'reasonProgressLabel',
+        progressPercentId: 'reasonProgressPercent',
+        progressBarFillId: 'reasonProgressBarFill',
+        resetBtnId: 'reasonResetBtn',
+        modules: [
+          {
+            id: "module-1",
+            title: "Module 1: Verbal & Mental Ability (Foundations)",
+            color: "#0284c7",
+            topics: [
+              { id: "series", step: "Step 01", name: "Series (Number, Alphabet & Alphanumeric)", subtopics: "Difference & ratio patterns, prime/square/cube series, missing & wrong term, letter position shifts, mixed alphanumeric sequences" },
+              { id: "coding-decoding", step: "Step 02", name: "Coding-Decoding", subtopics: "Letter-to-letter & letter-to-number coding, reverse alphabet pairs, substitution coding, symbol & matrix-based codes" },
+              { id: "analogy-classification", step: "Step 03", name: "Analogy & Classification", subtopics: "Word, number & letter analogies; odd-one-out classification based on arithmetic properties, synonyms/antonyms & GK relationships" },
+              { id: "direction-sense", step: "Step 04", name: "Direction Sense", subtopics: "Cardinal & intercardinal directions, left/right turns, shortest distance (Pythagoras), shadow & clock-hand orientation problems" },
+              { id: "blood-relations", step: "Step 05", name: "Blood Relations", subtopics: "Family tree construction, pointing/introducing statements, coded blood relations & multi-generation puzzles" },
+              { id: "order-ranking", step: "Step 06", name: "Order & Ranking", subtopics: "Position from left/right or top/bottom, total count in a row, interchanging positions & comparative height/weight/marks ranking" }
+            ]
+          },
+          {
+            id: "module-2",
+            title: "Module 2: Analytical & Logical Reasoning",
+            color: "#7c3aed",
+            topics: [
+              { id: "syllogism", step: "Step 07", name: "Syllogism", subtopics: "Venn diagram method, All/Some/No/Some-Not statements, either-or cases, possibility & 'only a few' conclusions" },
+              { id: "seating-puzzles", step: "Step 08", name: "Seating Arrangement & Basic Puzzles", subtopics: "Linear (single/double row), circular & square arrangements (facing inside/outside), floor/box/day-based scheduling puzzles" },
+              { id: "calendar-clock", step: "Step 09", name: "Calendar & Clock / Logical Problems", subtopics: "Odd days concept, leap years, finding day of a date, calendar repetition; angle between clock hands, gain/loss & mirror time" }
+            ]
+          },
+          {
+            id: "module-3",
+            title: "Module 3: Non-Verbal Reasoning",
+            color: "#059669",
+            topics: [
+              { id: "figure-series", step: "Step 10", name: "Figure Series & Pattern Recognition", subtopics: "Clockwise/anticlockwise rotation, element addition/deletion, shading shifts, figure completion & embedded figures" },
+              { id: "figure-analogy", step: "Step 11", name: "Figure Analogy & Figure Classification", subtopics: "Visual relationship mapping between figure pairs, odd-figure-out by sides, symmetry, line count & internal orientation" },
+              { id: "mirror-water", step: "Step 12", name: "Mirror & Water Images", subtopics: "Lateral inversion (vertical mirror) & vertical inversion (horizontal water reflection) of letters, numbers, clocks & shapes" },
+              { id: "venn-diagrams", step: "Step 13", name: "Venn Diagrams & Figure-Based Interpretation", subtopics: "Logical relationship circles (subset, intersection, disjoint) & quantitative data extraction from overlapping geometric shapes" }
+            ]
+          }
+        ]
+      });
+
+      // =========================================================================
+      // MODULE 6: COMPUTER AWARENESS DATA (Storage: 'computer_awareness_tracker_v1')
+      // =========================================================================
+      const computTracker = createSystematicTracker({
+        storageKey: 'computer_awareness_tracker_v1',
+        trackerLabel: 'Computer',
+        notePromptLabel: 'Shortcut / Study Notes',
+        containerId: 'computSyllabusContainer',
+        searchInputId: 'computSearchInput',
+        filterSelectId: 'computFilterSelect',
+        progressLabelId: 'computProgressLabel',
+        progressPercentId: 'computProgressPercent',
+        progressBarFillId: 'computProgressBarFill',
+        resetBtnId: 'computResetBtn',
+        modules: [
+          {
+            id: "comp-mod-1",
+            title: "Module 1: Computer Fundamentals & Software",
+            color: "#0284c7",
+            topics: [
+              { id: "comp-fundamentals", step: "Step 01", name: "Computer Fundamentals & Evolution", subtopics: "Generations of computers, classification (super, mainframe, mini, micro), block diagram & number systems (binary/hex)" },
+              { id: "comp-hardware", step: "Step 02", name: "Hardware, CPU & Memory Hierarchy", subtopics: "Input/output devices, ALU/CU, primary memory (RAM, ROM, Cache), secondary storage (SSD, HDD, Optical) & ports" },
+              { id: "comp-os", step: "Step 03", name: "Operating Systems & Windows", subtopics: "System vs application software, OS functions, Windows File Explorer, Control Panel, file extensions & system utilities" },
+              { id: "comp-shortcuts", step: "Step 04", name: "Keyboard Shortcuts & Abbreviations", subtopics: "Windows, browser, Word & Excel function keys (F1–F12), Ctrl/Alt combinations & standard IT acronyms" }
+            ]
+          },
+          {
+            id: "comp-mod-2",
+            title: "Module 2: MS Office, Networking & Cyber Security",
+            color: "#7c3aed",
+            topics: [
+              { id: "ms-word", step: "Step 05", name: "MS Word (Word Processing)", subtopics: "Formatting, mail merge, headers/footers, page layout, tables, track changes & .docx/.pdf tools" },
+              { id: "ms-excel", step: "Step 06", name: "MS Excel (Spreadsheets & Formulas)", subtopics: "Workbooks/cells, cell referencing ($), formulas (SUM, AVERAGE, IF, VLOOKUP, COUNT), charts & pivot tables" },
+              { id: "ms-ppt", step: "Step 07", name: "MS PowerPoint & DBMS Basics", subtopics: "Slide master, transitions/animations, presentation views; RDBMS concepts, primary keys & SQL basics" },
+              { id: "comp-net-sec", step: "Step 08", name: "Internet, Networking & Cyber Security", subtopics: "LAN/MAN/WAN, OSI & TCP/IP models, IP/MAC addresses, protocols (HTTP/HTTPS, FTP, SMTP), malware, firewall & encryption" }
+            ]
+          }
+        ]
+      });
+
+      // =========================================================================
+      // CENTRAL AGGREGATION & HOME DASHBOARD RENDERING
+      // =========================================================================
+      const SUBJECT_META = [
+        {
+          id: 'odia',
+          route: '#odia',
+          paper: 'paper1',
+          code: 'ODIA',
+          fullName: 'Odia Grammar',
+          subtitle: 'ଓଡ଼ିଆ ବ୍ୟାକରଣ — 4 Categories & Custom Topics',
+          accentBg: 'bg-indigo-600',
+          badgeBg: 'bg-indigo-50 text-indigo-700 border-indigo-200',
+          getStats: () => getOdiaSummary()
+        },
+        {
+          id: 'english',
+          route: '#english',
+          paper: 'paper1',
+          code: 'ENGLISH',
+          fullName: 'English Grammar',
+          subtitle: '15 Grammar Sections • 79 Video Lessons',
+          accentBg: 'bg-indigo-600',
+          badgeBg: 'bg-indigo-50 text-indigo-700 border-indigo-200',
+          getStats: () => getEnglishSummary()
+        },
+        {
+          id: 'gs',
+          route: '#gs',
+          paper: 'paper2',
+          code: 'GS',
+          fullName: 'Indian & Odisha GS',
+          subtitle: 'Indian GS, Odisha GS & Monthly Current Affairs',
+          accentBg: 'bg-violet-600',
+          badgeBg: 'bg-violet-50 text-violet-700 border-violet-200',
+          getStats: () => getGsSummary()
+        },
+        {
+          id: 'math',
+          route: '#math',
+          paper: 'paper2',
+          code: 'Math',
+          fullName: 'Quantitative Aptitude',
+          subtitle: '4 Progressive Modules • Arithmetic, Advance & DI',
+          accentBg: 'bg-violet-600',
+          badgeBg: 'bg-violet-50 text-violet-700 border-violet-200',
+          getStats: () => mathTracker.getSummary()
+        },
+        {
+          id: 'reason',
+          route: '#reason',
+          paper: 'paper2',
+          code: 'Reason',
+          fullName: 'Reasoning Ability',
+          subtitle: '3 Progressive Modules • Verbal, Analytical & Non-Verbal',
+          accentBg: 'bg-violet-600',
+          badgeBg: 'bg-violet-50 text-violet-700 border-violet-200',
+          getStats: () => reasonTracker.getSummary()
+        },
+        {
+          id: 'comput',
+          route: '#comput',
+          paper: 'paper2',
+          code: 'Comput',
+          fullName: 'Computer Awareness',
+          subtitle: '2 Modules • Fundamentals, MS Office, Network & Security',
+          accentBg: 'bg-violet-600',
+          badgeBg: 'bg-violet-50 text-violet-700 border-violet-200',
+          getStats: () => computTracker.getSummary()
+        }
+      ];
+
+      function buildHomeSubjectRow(subj) {
+        const stats = subj.getStats();
+        const isCompleted = stats.total > 0 && stats.done === stats.total;
+        const barColor = isCompleted ? 'bg-emerald-500' : subj.accentBg;
+        const inProgTag = stats.inProgress > 0
+          ? `<span class="text-[11px] font-semibold px-2 py-0.5 rounded-full bg-amber-100 text-amber-800">${stats.inProgress} in progress</span>`
+          : '';
+
+        const statusBadge = isCompleted
+          ? `<span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-xs font-bold bg-emerald-100 text-emerald-800">✓ Completed</span>`
+          : `<span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-xs font-semibold bg-amber-100/90 text-amber-800">${stats.remaining} left</span>`;
+
+        return `
+          <a href="${subj.route}"
+             class="group block rounded-xl border p-4 transition-all duration-200 hover:-translate-y-0.5 hover:shadow-md ${
+               isCompleted
+                 ? 'border-emerald-200 bg-emerald-50/30 hover:border-emerald-300'
+                 : 'border-slate-200/90 bg-slate-50/40 hover:bg-white hover:border-indigo-300'
+             }">
+            <div class="flex items-start justify-between gap-3 mb-2.5">
+              <div class="min-w-0">
+                <div class="flex items-center gap-2 flex-wrap">
+                  <span class="text-base sm:text-lg font-extrabold tracking-tight text-slate-900 group-hover:text-indigo-700 transition">
+                    ${escapeHtml(subj.code)}
+                  </span>
+                  <span class="text-xs font-semibold text-slate-500">— ${escapeHtml(subj.fullName)}</span>
+                  ${statusBadge}
+                  ${inProgTag}
+                </div>
+                <p class="text-xs text-slate-500 mt-0.5 truncate">${escapeHtml(subj.subtitle)}</p>
+              </div>
+
+              <div class="flex items-center gap-2.5 shrink-0">
+                <div class="text-right">
+                  <span class="text-xl sm:text-2xl font-extrabold tabular-nums ${isCompleted ? 'text-emerald-600' : 'text-slate-900'}">
+                    ${stats.pct}%
+                  </span>
+                  <span class="block text-[11px] font-semibold text-slate-400 tabular-nums">
+                    ${stats.done}/${stats.total} done
+                  </span>
+                </div>
+                <span class="w-8 h-8 rounded-lg bg-white border border-slate-200 group-hover:bg-indigo-600 group-hover:border-indigo-600 group-hover:text-white text-slate-500 flex items-center justify-center transition shadow-2xs">
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.3" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
+                  </svg>
+                </span>
+              </div>
+            </div>
+
+            <!-- Sketch Rectangular Progress Bar -->
+            <div class="w-full h-3.5 rounded-lg bg-slate-200/70 border border-slate-200/80 overflow-hidden p-0.5">
+              <div class="h-full rounded-md ${barColor} progress-fill" style="width: ${stats.pct}%"></div>
+            </div>
+          </a>
+        `;
+      }
+
+      function renderHomeDashboard() {
+        const enriched = SUBJECT_META.map(s => ({ ...s, stats: s.getStats() }));
+
+        const p1Subjects = enriched.filter(s => s.paper === 'paper1');
+        const p2Subjects = enriched.filter(s => s.paper === 'paper2');
+
+        document.getElementById('home-p1-list').innerHTML = p1Subjects.map(buildHomeSubjectRow).join('');
+        document.getElementById('home-p2-list').innerHTML = p2Subjects.map(buildHomeSubjectRow).join('');
+
+        // Paper 1 & Paper 2 averages
+        const p1Avg = Math.round(p1Subjects.reduce((acc, s) => acc + s.stats.pct, 0) / p1Subjects.length);
+        const p2Avg = Math.round(p2Subjects.reduce((acc, s) => acc + s.stats.pct, 0) / p2Subjects.length);
+
+        document.getElementById('home-p1-pct').textContent = `${p1Avg}%`;
+        document.getElementById('home-p1-bar').style.width = `${p1Avg}%`;
+        document.getElementById('home-p2-pct').textContent = `${p2Avg}%`;
+        document.getElementById('home-p2-bar').style.width = `${p2Avg}%`;
+
+        // Overall weighted completion across all items
+        const totalItems = enriched.reduce((acc, s) => acc + s.stats.total, 0);
+        const doneItems = enriched.reduce((acc, s) => acc + s.stats.done, 0);
+        const remItems = totalItems - doneItems;
+        const overallPct = totalItems === 0 ? 0 : Math.round((doneItems / totalItems) * 100);
+        const remainingPct = 100 - overallPct;
+
+        const circumference = 2 * Math.PI * 50;
+        const offset = circumference - (overallPct / 100) * circumference;
+        const ring = document.getElementById('home-overall-ring');
+        if (ring) {
+          ring.style.strokeDashoffset = offset.toFixed(3);
+          ring.setAttribute('stroke', overallPct === 100 ? '#10b981' : '#4f46e5');
+        }
+
+        document.getElementById('home-ring-pct').textContent = `${overallPct}%`;
+        document.getElementById('home-total-items-label').textContent = String(totalItems);
+        document.getElementById('home-completion-pct').textContent = `${overallPct}%`;
+        document.getElementById('home-completion-items').textContent = `${doneItems} of ${totalItems} items done`;
+        document.getElementById('home-remaining-pct').textContent = `${remainingPct}%`;
+        document.getElementById('home-remaining-items').textContent = `${remItems} items left`;
+        document.getElementById('home-share-done').textContent = `${overallPct}%`;
+        document.getElementById('home-share-rem').textContent = `${remainingPct}%`;
+        document.getElementById('home-mini-p1').textContent = `${p1Avg}%`;
+        document.getElementById('home-mini-p2').textContent = `${p2Avg}%`;
+
+        const overallBar = document.getElementById('home-overall-bar');
+        overallBar.style.width = `${overallPct}%`;
+        overallBar.className = `h-full progress-fill ${overallPct === 100 ? 'bg-emerald-500' : 'bg-indigo-600'}`;
+
+        // Completed vs Incompleted Subjects
+        const completedSubjs = enriched.filter(s => s.stats.total > 0 && s.stats.done === s.stats.total);
+        const incompletedSubjs = enriched.filter(s => !(s.stats.total > 0 && s.stats.done === s.stats.total));
+
+        document.getElementById('home-subj-ratio-badge').textContent = `${completedSubjs.length} / ${enriched.length} Completed`;
+        document.getElementById('home-completed-count').textContent = String(completedSubjs.length);
+        document.getElementById('home-incompleted-count').textContent = String(incompletedSubjs.length);
+
+        document.getElementById('home-completed-list').innerHTML = completedSubjs.length
+          ? completedSubjs.map(s => `
+              <li>
+                <a href="${s.route}" class="flex items-center justify-between gap-2 bg-white border border-emerald-200/80 rounded-lg px-2.5 py-1.5 hover:border-emerald-400 transition">
+                  <span class="font-bold text-emerald-950">${escapeHtml(s.code)}</span>
+                  <span class="text-[11px] font-bold text-emerald-700 bg-emerald-100 px-1.5 py-0.5 rounded tabular-nums">100%</span>
+                </a>
+              </li>
+            `).join('')
+          : `<li class="text-emerald-800/70 italic py-2">No subject at 100% yet</li>`;
+
+        document.getElementById('home-incompleted-list').innerHTML = incompletedSubjs.length
+          ? incompletedSubjs.map(s => `
+              <li>
+                <a href="${s.route}" class="flex items-center justify-between gap-2 bg-white border border-slate-200/90 rounded-lg px-2.5 py-1.5 hover:border-indigo-300 transition">
+                  <span class="font-bold text-slate-800">${escapeHtml(s.code)}</span>
+                  <span class="text-[11px] font-semibold text-amber-800 bg-amber-100 px-1.5 py-0.5 rounded tabular-nums">${s.stats.pct}% (${s.stats.remaining} left)</span>
+                </a>
+              </li>
+            `).join('')
+          : `<li class="text-emerald-700 font-semibold py-2">All 6 subjects completed!</li>`;
+      }
+
+      function renderSubViewNavbar(currentRoute) {
+        const switcher = document.getElementById('subview-switcher-pills');
+        const activeBadge = document.getElementById('subview-active-badge');
+        if (!switcher) return;
+
+        switcher.innerHTML = SUBJECT_META.map(s => {
+          const stats = s.getStats();
+          const isCurrent = s.route === currentRoute;
+          if (isCurrent && activeBadge) {
+            activeBadge.textContent = `${s.code}: ${stats.pct}% (${stats.done}/${stats.total})`;
+          }
+          return `
+            <a href="${s.route}"
+               class="px-2.5 py-1.5 rounded-lg text-xs font-bold transition tabular-nums ${
+                 isCurrent
+                   ? 'bg-indigo-600 text-white shadow-2xs'
+                   : 'bg-slate-100 hover:bg-slate-200 text-slate-700'
+               }">
+              ${escapeHtml(s.code)} <span class="opacity-85">${stats.pct}%</span>
+            </a>
+          `;
+        }).join('');
+      }
+
+      function syncAllDashboards() {
+        renderHomeDashboard();
+        const currentRoute = normalizeRoute(window.location.hash);
+        if (currentRoute !== '#home') {
+          renderSubViewNavbar(currentRoute);
+        }
+      }
+
+      // =========================================================================
+      // HASH ROUTER (#home, #odia, #english, #gs, #math, #reason, #comput)
+      // =========================================================================
+      const VALID_ROUTES = ['#home', '#odia', '#english', '#gs', '#math', '#reason', '#comput'];
+
+      function normalizeRoute(rawHash) {
+        const clean = (rawHash || '').toLowerCase().trim();
+        return VALID_ROUTES.includes(clean) ? clean : '#home';
+      }
+
+      function navigateTo(rawHash, pushHistory = false) {
+        const route = normalizeRoute(rawHash);
+        const viewId = `view-${route.slice(1)}`;
+
+        document.querySelectorAll('.app-view').forEach(el => {
+          el.classList.toggle('hidden', el.id !== viewId);
+        });
+
+        const subNavbar = document.getElementById('subview-navbar');
+        if (route === '#home') {
+          subNavbar.classList.add('hidden');
+          renderHomeDashboard();
+        } else {
+          subNavbar.classList.remove('hidden');
+          renderSubViewNavbar(route);
+        }
+
+        if (pushHistory && window.location.hash !== route) {
+          history.pushState(null, '', route);
+        }
+        window.scrollTo({ top: 0, behavior: 'instant' });
+      }
+
+      window.addEventListener('hashchange', () => {
+        navigateTo(window.location.hash, false);
+      });
+
+      // Cross-tab storage listener so updates in another tab sync live
+      window.addEventListener('storage', () => {
+        loadOdia();
+        loadEnglish();
+        loadGs();
+        mathTracker.load();
+        reasonTracker.load();
+        computTracker.load();
+        renderOdia();
+        renderEnglish();
+        renderGs();
+        mathTracker.render();
+        reasonTracker.render();
+        computTracker.render();
+        syncAllDashboards();
+      });
+
+      // =========================================================================
+      // HOME GLOBAL BACKUP (EXPORT / IMPORT) & RESET ALL DATA
+      // =========================================================================
+      document.getElementById('home-export-btn').addEventListener('click', () => {
+        const bundle = {
+          app: 'ExamSyllabusPreparationTracker',
+          version: 1,
+          exportedAt: new Date().toISOString(),
+          odia: odiaLessons,
+          english: [...engCompleted],
+          gs: gsState.topics,
+          math: mathTracker.exportData(),
+          reason: reasonTracker.exportData(),
+          comput: computTracker.exportData()
+        };
+        const blob = new Blob([JSON.stringify(bundle, null, 2)], { type: 'application/json' });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = `exam-preparation-backup-${new Date().toISOString().slice(0, 10)}.json`;
+        document.body.appendChild(a);
+        a.click();
+        a.remove();
+        URL.revokeObjectURL(url);
+        showToast('Exported complete backup for all 6 subjects!', 'success');
+      });
+
+      const homeImportInput = document.getElementById('home-import-input');
+      document.getElementById('home-import-btn').addEventListener('click', () => homeImportInput.click());
+      homeImportInput.addEventListener('change', (e) => {
+        const file = e.target.files && e.target.files[0];
+        if (!file) return;
+        const reader = new FileReader();
+        reader.onload = () => {
+          try {
+            const parsed = JSON.parse(String(reader.result));
+            if (!parsed || parsed.app !== 'ExamSyllabusPreparationTracker') {
+              throw new Error('Invalid backup file');
+            }
+            if (Array.isArray(parsed.odia)) {
+              odiaLessons = parsed.odia;
+              saveOdia();
+              renderOdia();
+            }
+            if (Array.isArray(parsed.english)) {
+              engCompleted = new Set(parsed.english.filter(x => Number.isInteger(x) && x >= 0 && x < ENG_TOTAL_LESSONS));
+              saveEnglish();
+              renderEnglish();
+            }
+            if (Array.isArray(parsed.gs)) {
+              gsState.topics = parsed.gs;
+              saveGs();
+              renderGs();
+            }
+            if (parsed.math) mathTracker.importData(parsed.math);
+            if (parsed.reason) reasonTracker.importData(parsed.reason);
+            if (parsed.comput) computTracker.importData(parsed.comput);
+
+            syncAllDashboards();
+            showToast('All 6 subject trackers restored from backup!', 'success');
+          } catch (_) {
+            showToast('Invalid backup JSON file.', 'danger');
+          }
+          homeImportInput.value = '';
+        };
+        reader.readAsText(file);
+      });
+
+      document.getElementById('home-reset-all-btn').addEventListener('click', () => {
+        openConfirm({
+          title: 'Reset All Data Across Every Subject?',
+          message: 'This will reset progress and notes across ODIA, ENGLISH, GS, Math, Reason, and Comput back to 0%.',
+          confirmText: 'Reset Everything',
+          onConfirm: () => {
+            odiaLessons = structuredClone(ODIA_DEFAULT_LESSONS);
+            saveOdia();
+            renderOdia();
+
+            engCompleted.clear();
+            saveEnglish();
+            renderEnglish();
+
+            gsState.topics = GS_DEFAULT_TOPICS.map(t => ({ ...t, status: 'not-started', note: '', custom: false }));
+            saveGs();
+            renderGs();
+
+            mathTracker.reset();
+            reasonTracker.reset();
+            computTracker.reset();
+
+            syncAllDashboards();
+            showToast('All 6 subjects have been reset to 0%', 'info');
+          }
+        });
+      });
+
+      // Escape key closes modals
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') {
+          closeConfirm();
+          closeGsAddModal();
+          closeGsNoteModal();
+        }
+      });
+
+      // =========================================================================
+      // DYNAMIC WEB APP MANIFEST (Named "SYLLABUS" with Custom Book+Check Icon)
+      // =========================================================================
+      (() => {
+        try {
+          const iconSvg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#4f46e5"/><stop offset="100%" stop-color="#7c3aed"/></linearGradient></defs><rect width="64" height="64" rx="16" fill="url(#g)"/><path d="M19 18h20a4 4 0 0 1 4 4v24a2 2 0 0 1-2 2H21a4 4 0 0 1-4-4V20a2 2 0 0 1 2-2z" fill="none" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round"/><path d="M24 26h13M24 33h13M24 40h8" stroke="#ffffff" stroke-width="3.2" stroke-linecap="round"/><circle cx="46" cy="44" r="10" fill="#10b981" stroke="#ffffff" stroke-width="2.5"/><path d="M42 44l2.7 2.7L50 41.3" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
+          const iconUrl = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(iconSvg);
+          const manifest = {
+            name: 'SYLLABUS',
+            short_name: 'SYLLABUS',
+            description: 'Exam Syllabus & Preparation Tracker — Paper 1 & Paper 2',
+            start_url: '#home',
+            display: 'standalone',
+            background_color: '#f8fafc',
+            theme_color: '#4f46e5',
+            icons: [
+              { src: iconUrl, sizes: '192x192', type: 'image/svg+xml', purpose: 'any maskable' },
+              { src: iconUrl, sizes: '512x512', type: 'image/svg+xml', purpose: 'any maskable' }
+            ]
+          };
+          const blob = new Blob([JSON.stringify(manifest)], { type: 'application/manifest+json' });
+          const link = document.createElement('link');
+          link.rel = 'manifest';
+          link.href = URL.createObjectURL(blob);
+          document.head.appendChild(link);
+        } catch (_) {}
+      })();
+
+      // =========================================================================
+      // INITIALIZATION
+      // =========================================================================
+      loadOdia();
+      loadEnglish();
+      initGsTheme();
+      loadGs();
+      mathTracker.load();
+      reasonTracker.load();
+      computTracker.load();
+
+      renderOdia();
+      renderEnglish();
+      renderGs();
+      mathTracker.render();
+      reasonTracker.render();
+      computTracker.render();
+      renderHomeDashboard();
+
+      navigateTo(window.location.hash || '#home', false);
+    })();
+  </script>
+</body>
+</html>
